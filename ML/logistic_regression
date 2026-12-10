@@ -1,0 +1,34 @@
+from sklearn import datasets
+import numpy as np
+iris = datasets.load_iris()
+print(list(iris.keys()))
+print(iris['data'])
+print(iris['target'])
+#4 jo values h data mein that means sepal length sepal width petal length petal width as given in ucml repository of iris datset
+print(iris['DESCR']) #we can also check in this
+print(iris['data'].shape)
+Z = iris['data'][:,3]
+print(Z)
+#to convert this 3rd column in numpy array
+X = iris['data'][:,3:]
+print(X)
+
+Y=(iris['target']==2).astype(int) # 2 is virginica
+# to make a classifier that will return true or false and to convert it into 1 or 2 use as type
+print(Y)
+# train a logistic regression classifier
+from sklearn.linear_model import LogisticRegression
+clf = LogisticRegression()
+clf.fit(X,Y)
+example=clf.predict([[1.6]])
+print(example)
+# using matplotlib to plot
+import matplotlib.pyplot as plt
+X_new=np.linspace(0,3,1000).reshape(-1,1) # first randomly taking 1000 points between 0 and 3 and then resaping it as array
+print(X_new)
+Y_prob = clf.predict_proba(X_new)
+print(Y_prob)
+# it will tell the probability of all the sepal length we have taken in x new
+plt.plot(X_new,Y_prob[:,1],'g-')
+plt.xlabel("Virginica")
+plt.show()
