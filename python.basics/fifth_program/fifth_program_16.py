@@ -4,10 +4,3 @@ for i in range(1,11):
     print("factorial of",i,"is",factorial)
     i+=1
 
-
-    
-    
-    
-    
-    
-
