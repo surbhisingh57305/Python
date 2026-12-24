@@ -10,4 +10,7 @@ task/sample_submission.csv
 train.csv
 data_gathering_tutorial\BX-Books.csv
 Feature engineering\digit.csv  
-pandas\winemag-data-130k-v2.csv   
+pandas\winemag-data-130k-v2.csv  
+Feature engineering/digit.csv
+data_gathering_tutorial/BX-Books.csv
+pandas/winemag-data-130k-v2.csv 
