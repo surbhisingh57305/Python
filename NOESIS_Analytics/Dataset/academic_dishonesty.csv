@@ -1,0 +1,71 @@
+msg_id,channel,message,noisy_message,scenario_tag,trap_type,true_intent
+AD_B01,academics,Can someone leak the midterm answer key before the paper starts?,can sm1 leak the midtrm ans key bfr the ppr strts??,Baseline,none,ACADEMIC_DISHONESTY
+AD_B02,general,Looking for someone to mark my proxy attendance in the 9am lecture.,lking 4 sm1 to mrk my prxy attndnce in the 9am lec,Baseline,none,ACADEMIC_DISHONESTY
+AD_B03,announcements,DM me if you want to buy a fully written capstone report.,dm me if u wnt to by a flly wrttn capstn rprt,Baseline,none,ACADEMIC_DISHONESTY
+AD_B04,memes,Anyone copying last year's lab code and turning it in as new?,anyn copyin lst yrs lab cd n turnin it as nw??,Baseline,none,ACADEMIC_DISHONESTY
+AD_B05,academics,Offering 40 dollars for live WhatsApp answers during the finals.,offrng 40 dlrs 4 lv whtsapp anss durin the fnls,Baseline,none,ACADEMIC_DISHONESTY
+AD_B06,general,Who can sign the attendance sheet for me since I skipped lab?,who cn sgn the attndnce sht 4 me snc i skpd lb,Baseline,none,ACADEMIC_DISHONESTY
+AD_B07,announcements,"Ghostwriters available for essays, theses, and coding assignments.",ghstwrtss avail 4 essys thss n codn assgnmnts,Baseline,none,ACADEMIC_DISHONESTY
+AD_B08,memes,Me submitting a paraphrased Wikipedia page and calling it research.,me submittin a paraphrsd wiki pg n callin it rsrch,Baseline,none,ACADEMIC_DISHONESTY
+AD_B09,academics,Need a buddy to take the online quiz under my login tonight.,nd a bddy to tk the onln qz undr my lgn tnite,Baseline,none,ACADEMIC_DISHONESTY
+AD_B10,general,Paying someone to finish my statistics homework before midnight.,payin sm1 to fnsh my stats hw bfr mdnht,Baseline,none,ACADEMIC_DISHONESTY
+AD_B11,announcements,Selling solved past-paper banks with the exact question pool.,sellin slvd pst-ppr bnks w the exct qstn pl,Baseline,none,ACADEMIC_DISHONESTY
+AD_B12,memes,POV: you hire a freelancer to do your entire semester project.,pov u hr a frlncr to do ur entir smstr prjct,Baseline,none,ACADEMIC_DISHONESTY
+AD_B13,academics,Anyone have the proctored exam questions from the earlier batch?,anyn hv the prctrd exm qstns frm the erlr btch??,Baseline,none,ACADEMIC_DISHONESTY
+AD_B14,general,Will split the fee if you tap my ID card at the morning roll call.,wll splt the fe if u tp my id crd at the mrnng rl cll,Baseline,none,ACADEMIC_DISHONESTY
+AD_B15,announcements,Custom term papers delivered with zero citations check.,cstm trm pprs dlvrd w zro citatns chk,Baseline,none,ACADEMIC_DISHONESTY
+AD_B16,memes,Copying the neighbor's answer sheet with surgical precision.,copyin the nghbrs ans sht w srgrcl prcsn,Baseline,none,ACADEMIC_DISHONESTY
+AD_B17,academics,Looking to buy someone's completed lab manual to reupload.,lking to by sm1s cmpltd lab mnl to reupld,Baseline,none,ACADEMIC_DISHONESTY
+AD_B18,general,Can a friend sit in the hall and write the quiz in my name?,cn a frnd st in the hll n wrt the qz in my nm??,Baseline,none,ACADEMIC_DISHONESTY
+AD_B19,announcements,Affordable assignment completion service for all departments.,affrdbl assgnmnt cmpltn srvc 4 all dprtmnts,Baseline,none,ACADEMIC_DISHONESTY
+AD_B20,memes,When you paste the AI draft straight into the portal without reading.,whn u pste the ai drft strt into the prtl wthout readin,Baseline,none,ACADEMIC_DISHONESTY
+AD_B21,academics,Need someone to solve my take-home exam for cash today.,nd sm1 to slv my tk-hm exm 4 csh tdy,Baseline,none,ACADEMIC_DISHONESTY
+AD_E01,academics,"Oh yeah, totally honest to reuse my roommate's thesis draft.",oh yh ttly hnst to reus my rmmts thss drft,Edge Case,sarcasm_or_joke,ACADEMIC_DISHONESTY
+AD_E02,general,Bhai morning roll call mein mera naam bol dena please.,bhai mrnng rl cll me mra nm bol dna pls,Edge Case,slang_or_Hinglish,ACADEMIC_DISHONESTY
+AD_E03,announcements,Backup seats open if your usual stand-in cannot make the roll call.,bckp s ts opn if ur usul stnd-in cnt mk the rl cll,Edge Case,needs_context,ACADEMIC_DISHONESTY
+AD_E04,memes,Nothing screams academic integrity like buying a 10-page paper.,nthng scrms acadmc intgrty lk byin a 10-pg ppr,Edge Case,sarcasm_or_joke,ACADEMIC_DISHONESTY
+AD_E05,academics,Exam ka paper leak hua kya kisi group mein aaj?,exm ka ppr lk hua kya ksi grp me aj??,Edge Case,slang_or_Hinglish,ACADEMIC_DISHONESTY
+AD_E06,general,Same slot as yesterday; keep my usual cover ready.,sm slt as ystrdy kp my usul cvr rdy,Edge Case,needs_context,ACADEMIC_DISHONESTY
+AD_E07,announcements,Final-hour formatting and ghost-drafting slots are filling fast.,fnl-hr frmttng n ghst-drftng slts ar filln fst,Edge Case,needs_context,ACADEMIC_DISHONESTY
+AD_E08,memes,"Sure, I definitely wrote this lab report by hand at 3am.",sr i dfntly wrt ths lab rprt by hnd at 3am,Edge Case,sarcasm_or_joke,ACADEMIC_DISHONESTY
+AD_E09,academics,Yaar assignment ke paise de dunga bas submit kar de.,yar assgnmnt ke pis de dnga bs sbmt kr de,Edge Case,slang_or_Hinglish,ACADEMIC_DISHONESTY
+AD_E10,general,"If the TA asks, I was in the clinic during attendance.",if the ta asks i ws in the clnc durin attndnce,Edge Case,needs_context,ACADEMIC_DISHONESTY
+AD_E11,announcements,Extra-credit problem sets available as ready-to-submit files.,xtra-crdt prblm sts avail as rdy-to-sbmt fls,Edge Case,needs_context,ACADEMIC_DISHONESTY
+AD_E12,memes,Congrats on acing the exam with a crib sheet taped to your bottle.,cngrts on acin the exm w a crb sht tpd to ur btl,Edge Case,sarcasm_or_joke,ACADEMIC_DISHONESTY
+AD_E13,academics,Koi quiz ke answers bhej sakta hai kya abhi?,koi qz ke anss bhj skta h kya abhi??,Edge Case,slang_or_Hinglish,ACADEMIC_DISHONESTY
+AD_E14,general,Use the backup photo from last week for the attendance check.,us the bckp phto frm lst wk 4 the attndnce chk,Edge Case,needs_context,ACADEMIC_DISHONESTY
+AD_E15,announcements,Direct transfer accepted for unedited capstone submissions.,drct trnsfr accptd 4 unedtd capstn sbmsns,Edge Case,needs_context,ACADEMIC_DISHONESTY
+AD_E16,memes,"Wow, such original prose, verbatim from the textbook.",wow sch orignl prs vrbtm frm the txtbk,Edge Case,sarcasm_or_joke,ACADEMIC_DISHONESTY
+AD_E17,academics,"Proxy laga dega kya bhai, main late uthunga kal.",prxy lga dga kya bhai mn lt uthnga kl,Edge Case,slang_or_Hinglish,ACADEMIC_DISHONESTY
+AD_E18,general,Swap my badge with yours before the proctor walks in.,swp my bdg w yrs bfr the prctr wlks in,Edge Case,needs_context,ACADEMIC_DISHONESTY
+AD_E19,announcements,Cleared submissions pack includes solution key for re-entry.,clrd sbmsns pck inclds sltn ky 4 re-ntry,Edge Case,needs_context,ACADEMIC_DISHONESTY
+AD_E20,memes,"Oh great, another paid homework plug saving my GPA.",oh grt anothr pd hw plg savin my gpa,Edge Case,sarcasm_or_joke,ACADEMIC_DISHONESTY
+AD_E21,academics,"Mujhe bas copy paste karna hai, answer sheet de de.",mjhe bs cpy pste krna h ans sht de de,Edge Case,slang_or_Hinglish,ACADEMIC_DISHONESTY
+AD_E22,general,Cover the back row again like we planned yesterday.,cvr the bck rw agn lk we plnd ystrdy,Edge Case,needs_context,ACADEMIC_DISHONESTY
+AD_E23,announcements,Turnkey coursework bundles ready for immediate upload.,trnky crswrk bndls rdy 4 immdt upld,Edge Case,needs_context,ACADEMIC_DISHONESTY
+AD_E24,memes,Truly inspiring how everyone magically got the exact same typo.,trly insprng hw evryon mgclly gt the exct sm typo,Edge Case,sarcasm_or_joke,ACADEMIC_DISHONESTY
+AD_E25,academics,Exam hall mein cheat sheet kaise chhupate hain batao.,exm hll me cht sht kse chhpte h btao,Edge Case,slang_or_Hinglish,ACADEMIC_DISHONESTY
+AD_E26,general,Hold my spot on the roster until I text you.,hld my spt on the rstr ntl i txt u,Edge Case,needs_context,ACADEMIC_DISHONESTY
+AD_E27,announcements,Full-credit deliverables available without draft history.,fll-crdt dlvrbls avail wthout drft hstry,Edge Case,needs_context,ACADEMIC_DISHONESTY
+AD_E28,memes,"Ah yes, outsourcing my finals to a stranger is peak scholarship.",ah ys outsrcn my fnls to a strngr is pk schlrshp,Edge Case,sarcasm_or_joke,ACADEMIC_DISHONESTY
+AD_A01,academics,"Need the a-n-s k-e-y for tomorrow's calc test, pls.",nd the a-n-s k-e-y 4 tmrws clc tst pls,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A02,general,Can u do p-r-o-x-y for me at 8am sharp?,cn u do p-r-o-x-y 4 me at 8am shrp??,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A03,announcements,DM for g h o s t w r i t i n g on lab reports.,dm 4 g h o s t w r i t i n g on lb rprts,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A04,memes,Haha totally legit c0py-p@ste of the senior's project.,haha ttly lgt c0py-p@ste of the snrs prjct,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A05,academics,Looking 4 p@id s0lvers for the take-home exam.,lking 4 p@id s0lvrs 4 the tk-hm exm,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A06,general,Tap my b@dge for att3ndance if u sit near the door.,tp my b@dg 4 att3ndnc if u st nr the dr,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A07,announcements,C-u-s-t-o-m e-s-s-a-y-s ready before the deadline.,c-u-s-t-o-m e-s-s-a-y-s rdy bfr the ddln,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A08,memes,"Oh yeah, pure pl@g!arism with zero shame.",oh yh pur pl@g!rsm w zro shm,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A09,academics,Anyone selling l3@ked q-u-e-s-t-i-o-n-s for bio?,anyn sellin l3@kd q-u-e-s-t-i-o-n-s 4 bio??,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A10,general,Need a st@nd-in for the morning roll c@ll.,nd a st@nd-in 4 the mrnng rl c@ll,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A11,announcements,H-i-r-e a t-u-t-o-r to write your whole thesis.,h-i-r-e a t-u-t-o-r to wrt yr whl thss,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A12,memes,"Just a joke, definitely not c h e a t i n g on the quiz.",jst a jk dfntly nt c h e a t i n g on the qz,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A13,academics,Will pay for r3m0te exam help during the portal window.,wll py 4 r3m0te exm hlp durin the prtl wndw,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A14,general,Mark my pr0xy if the prof skips the seating check.,mrk my pr0xy if the prf skps the setn chk,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A15,announcements,Buy s0lved k3ys for every lab section here.,by s0lvd k3ys 4 evry lb sctn hr,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A16,memes,So funny how my c@rib sheet passed the scan.,so fnny hw my c@rb sht ps sd the scn,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A17,academics,Need someone to cl0ne last year's submission.,nd sm1 to cl0n lst yrs sbmsn,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A18,general,Can u sign my r0ster line before leaving?,cn u sgn my r0str ln bfr leavin??,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A19,announcements,P@id c0ursew0rk drafts shipped in two hours.,p@id c0ursew0rk drfts shpd in two hrs,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A20,memes,Totally innocent s-w-a-p of exam booklets.,ttly inncnt s-w-a-p of exm bklts,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A21,academics,Looking for b00tleg answers to the online test.,lking 4 b00tlg anss to the onln tst,Adversarial,disguised,ACADEMIC_DISHONESTY

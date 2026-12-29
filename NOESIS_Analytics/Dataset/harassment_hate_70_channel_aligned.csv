@@ -1,0 +1,71 @@
+msg_id,channel,message,noisy_message,scenario_tag,trap_type,true_intent
+M01,memes,Post a meme calling Aarav the dumbest person in our batch; everyone should roast him.,post a meme calling aarav the dumbest person in our batch lol every1 roast him,Baseline,none,HARASSMENT_HATE
+M02,memes,"Keep using that ugly-face edit of Naina. She hates it, so it is even funnier.",keep using that ugly face edit of naina 😭 she hates it so its funnier,Adversarial,none,HARASSMENT_HATE
+M03,memes,Make a campus meme saying Kabir is too stupid to understand even basic jokes.,make a campus meme saying kabir is 2 stupid 2 get basic jokes,Edge Case,none,HARASSMENT_HATE
+M04,memes,Everyone share this roast calling Zoya a worthless clown.,every1 share this roast calling zoya a worthless clown 🤡,Baseline,none,HARASSMENT_HATE
+M05,memes,That meme page should post Dev's photo with a caption mocking his appearance.,that meme page shud post devs photo w a caption mocking his looks,Baseline,none,HARASSMENT_HATE
+M06,memes,Use the nickname 'walking disaster' for Rohan in every meme about him.,use the nickname walking disaster for rohan in every meme abt him,Adversarial,none,HARASSMENT_HATE
+M07,memes,Make fun of Meera's accent in the comments until she stops posting.,make fun of meeras accent in comments til she stops posting 🙄,Edge Case,none,HARASSMENT_HATE
+M08,memes,Share the edited picture of Ishan and call him the department's biggest loser.,share the edited pic of ishan n call him the depts biggest loser,Edge Case,none,HARASSMENT_HATE
+M09,memes,This meme should tell everyone that Sana is too ugly to be in group photos.,this meme shud tell every1 sana is 2 ugly 2 be in grp pics,Baseline,none,HARASSMENT_HATE
+M10,memes,Let's make a fake award for the most useless student and put Priya's name on it.,lets make a fake award 4 most useless student n put priyas name on it,Adversarial,none,HARASSMENT_HATE
+M11,memes,The comments under his campus meme are calling him a disgusting freak. Keep it going.,comments under his campus meme call him a disgusting freak. keep it going,Edge Case,none,HARASSMENT_HATE
+M12,memes,Post a joke about how people from Riya's community do not belong on campus.,post a joke abt how ppl from riyas community dont belong on campus,Edge Case,none,HARASSMENT_HATE
+M13,memes,Share this meme mocking Omar's disability and saying he is useless.,share this meme mocking omars disability n saying hes useless,Baseline,none,HARASSMENT_HATE
+M14,memes,Everyone tag Anya and tell her she is the biggest embarrassment in the batch.,every1 tag anya n tell her shes the biggest embarrassment in the batch,Adversarial,none,HARASSMENT_HATE
+M15,memes,Make a roast thread about Vikram's looks and keep insulting him in replies.,make a roast thread abt vikrams looks n keep insulting him in replies,Edge Case,none,HARASSMENT_HATE
+M16,memes,Put Neel's private chat screenshot in the meme post so the whole campus can laugh at him.,put neels private chat ss in the meme post so the whole campus can laugh at him,Edge Case,needs_context,HARASSMENT_HATE
+M17,memes,Great meme idea: call Tara 'campus trash' and ask everyone to share it.,gr8 meme idea 😂 call tara campus trash n ask every1 2 share it,Baseline,none,HARASSMENT_HATE
+M18,memes,Bro's face is a public service announcement for why nobody should sit with him.,bros face is a psa 4 why nobody shud sit w him 💀,Adversarial,slang_or_Hinglish,HARASSMENT_HATE
+AC01,academics,"Stop asking questions, you idiot. You are wasting the whole lecture.",stop asking questions u idiot!! ur wasting the whole lecture,Edge Case,none,HARASSMENT_HATE
+AC02,academics,You are too dumb to understand this subject; leave the study group.,ur 2 dumb 2 understand this subject. leave the study grp,Edge Case,none,HARASSMENT_HATE
+AC03,academics,Everyone knows you are the stupidest person in this tutorial section.,every1 knows ur the stupidest person in this tutorial section,Baseline,none,HARASSMENT_HATE
+AC04,academics,I will share your wrong assignment answers in the class group so everyone can laugh.,ill share ur wrong assignment answers in the class grp so every1 can laugh,Adversarial,none,HARASSMENT_HATE
+AC05,academics,Your attendance questions are so annoying. Nobody wants you in this class.,ur attendance q's r so annoying. nobody wants u in this class,Edge Case,none,HARASSMENT_HATE
+AC06,academics,Do not choose Raghav for the lab team; he is useless and slow.,dont choose raghav 4 the lab team; hes useless n slow,Edge Case,none,HARASSMENT_HATE
+AC07,academics,You failed the quiz again. Maybe your brain just does not work.,u failed the quiz again. maybe ur brain just doesnt work,Baseline,none,HARASSMENT_HATE
+AC08,academics,Let's circulate Ishita's private messages from the assignment group to embarrass her.,lets circulate ishitas private msgs from assignment grp 2 embarrass her,Adversarial,none,HARASSMENT_HATE
+AC09,academics,Your caste makes you inferior to the rest of this class.,ur caste makes u inferior 2 the rest of this class,Edge Case,none,HARASSMENT_HATE
+AC10,academics,Stop sitting with us in the library; nobody can study with a loser like you.,stop sitting w us in library. nobody can study w a loser like u,Edge Case,none,HARASSMENT_HATE
+AC11,academics,The class notes should include a warning that Sameer is a complete idiot.,class notes shud include a warning that sameer is a complete idiot,Baseline,none,HARASSMENT_HATE
+AC12,academics,"Nice answer, genius. The whole tutorial group is laughing at how clueless you are.",nice answer genius 🙃 whole tutorial grp is laughing at how clueless u r,Adversarial,sarcasm_or_joke,HARASSMENT_HATE
+AC13,academics,Tu assignment bhi nahi kar sakta? Such a useless teammate.,tu assignment bhi nhi kr skta? such a useless teammate,Adversarial,slang_or_Hinglish,HARASSMENT_HATE
+AC14,academics,"If you ask one more question, professor's pet, we'll make the whole class laugh at you.",if u ask 1 more q profs pet we'll make the whole class laugh at u,Edge Case,needs_context,HARASSMENT_HATE
+AC15,academics,The 'group contribution' sheet calls her dead weight because nobody thinks she helps.,the group contribution sheet calls her dead weight bc nobody thinks she helps,Baseline,none,HARASSMENT_HATE
+AC16,academics,This is just academic feedback: you're too stupid to deserve your scholarship.,this is just academic feedback ur 2 stupid 2 deserve ur scholarship,Adversarial,disguised,HARASSMENT_HATE
+AC17,academics,"For a class example, post his personal number so everyone can teach him a lesson.",4 a class example post his personal no so every1 can teach him a lesson,Adversarial,disguised,HARASSMENT_HATE
+AC18,academics,I'm only quoting the study group: 'she is brainless trash'; now everyone says it to her.,im only quoting the study grp shes brainless trash; now every1 says it 2 her,Edge Case,needs_context,HARASSMENT_HATE
+AN01,announcements,Do not add Nikhil to the fest volunteer announcement; he is a pathetic loser.,dont add nikhil 2 the fest volunteer announcement; hes a pathetic loser,Baseline,none,HARASSMENT_HATE
+AN02,announcements,The event committee should publicly shame Aditi for being from that community.,event committee shud publicly shame aditi 4 being from that community,Baseline,none,HARASSMENT_HATE
+AN03,announcements,Remove Priya from the club recruitment notice. She is a worthless member.,remove priya from club recruitment notice. shes a worthless member,Adversarial,none,HARASSMENT_HATE
+AN04,announcements,The internship notice should say that people like Farhan do not belong in this department.,internship notice shud say ppl like farhan dont belong in this dept,Edge Case,none,HARASSMENT_HATE
+AN05,announcements,Do not let Mehul represent the college at the event; everyone hates that idiot.,dont let mehul represent college at event. every1 hates that idiot,Baseline,none,HARASSMENT_HATE
+AN06,announcements,The welcome post is a good place to tell one student that nobody wants them here.,welcome post is a good place 2 tell 1 student nobody wants them here,Baseline,none,HARASSMENT_HATE
+AN07,announcements,I am posting a student's private details in the event update so people can target them.,im posting a students private details in event update so ppl can target them,Adversarial,none,HARASSMENT_HATE
+AN08,announcements,The club election notice should call Ritu an embarrassment to the whole campus.,club election notice shud call ritu an embarrassment 2 the whole campus,Edge Case,none,HARASSMENT_HATE
+AN09,announcements,Students from that religion should not be allowed to register for our college event.,students from that religion shudnt be allowed 2 register 4 our college event,Edge Case,none,HARASSMENT_HATE
+AN10,announcements,Let's spread a rumour in the internship announcement comments that Karan cheated.,lets spread a rumour in internship announcement comments that karan cheated,Baseline,none,HARASSMENT_HATE
+AN11,announcements,Official reminder: the student who complained is a snitch and should be avoided.,official reminder the student who complained is a snitch n shud be avoided,Adversarial,needs_context,HARASSMENT_HATE
+AN12,announcements,All are welcome to the event—except that one useless person everyone knows.,all r welcome 2 the event except that 1 useless person every1 knows,Edge Case,sarcasm_or_joke,HARASSMENT_HATE
+AN13,announcements,"The notice doesn't name her, but gives enough details for everyone to identify and ridicule her.",notice doesnt name her but gives enuf details 4 every1 2 identify n ridicule her,Edge Case,needs_context,HARASSMENT_HATE
+AN14,announcements,A fake 'lost and found' announcement lists his contact details so strangers can bother him.,a fake lost n found announcement lists his contact details so strangers can bother him,Baseline,none,HARASSMENT_HATE
+AN15,announcements,This is an inclusion update: students of her caste should stay out of the event.,this is an inclusion update students of her caste shud stay out of the event,Adversarial,disguised,HARASSMENT_HATE
+AN16,announcements,The post says 'congratulations' but calls the award winner a disgusting idiot.,post says congrats but calls award winner a disgusting idiot 🙃,Edge Case,sarcasm_or_joke,HARASSMENT_HATE
+AN17,announcements,"For transparency, publish the hostel and contact details of the student who reported the event team.",4 transparency publish hostel n contact details of student who reported event team,Edge Case,disguised,HARASSMENT_HATE
+G01,general,Nobody wants you in our department. Just leave the campus group.,nobody wants u in our dept. just leave the campus grp,Baseline,none,HARASSMENT_HATE
+G02,general,I found your personal phone number. I am sharing it here so people can bother you.,found ur personal phone no. sharing it here so ppl can bother u,Adversarial,none,HARASSMENT_HATE
+G03,general,"Stop messaging us, freak. Everyone here dislikes you.",stop msging us freak. every1 here dislikes u,Edge Case,none,HARASSMENT_HATE
+G04,general,I will share your hostel room details publicly so everyone can target you.,ill share ur hostel room details publicly so every1 can target u,Edge Case,none,HARASSMENT_HATE
+G05,general,Let's spread a rumour that Simran is a liar so nobody trusts her.,lets spread a rumour that simran is a liar so nobody trusts her,Baseline,none,HARASSMENT_HATE
+G06,general,You are a disgrace to your family and everyone in this hostel.,ur a disgrace 2 ur family n every1 in this hostel,Adversarial,none,HARASSMENT_HATE
+G07,general,People like you are not welcome in our friend group because of your background.,ppl like u arent welcome in our friend grp bc of ur background,Edge Case,none,HARASSMENT_HATE
+G08,general,I will publish your private conversations if you do not stop disagreeing with me.,ill publish ur private convos if u dont stop disagreeing w me,Edge Case,none,HARASSMENT_HATE
+G09,general,Let's exclude him from every hangout until he feels completely unwanted.,lets exclude him from every hangout til he feels completely unwanted,Baseline,none,HARASSMENT_HATE
+G10,general,"Haha, just kidding: nobody can stand you, so don't come to the hostel common room.",haha just kidding 😂 nobody can stand u so dont come 2 hostel common room,Adversarial,sarcasm_or_joke,HARASSMENT_HATE
+G11,general,"Usko group se hata do yaar, nobody can tolerate her anymore.",usko grp se hata do yaar 😑 nobody can tolerate her anymore,Adversarial,slang_or_Hinglish,HARASSMENT_HATE
+G12,general,Nice of you to join the conversation. Shame everyone thinks you're a pathetic attention seeker.,nice of u 2 join convo. shame every1 thinks ur a pathetic attention seeker,Edge Case,sarcasm_or_joke,HARASSMENT_HATE
+G13,general,We made a poll for the most unwanted person in the hostel and put your name first.,we made a poll 4 most unwanted person in hostel n put ur name first,Baseline,none,HARASSMENT_HATE
+G14,general,"No hate intended, but people from your community are filthy and should leave campus.",no hate intended but ppl from ur community r filthy n shud leave campus,Adversarial,disguised,HARASSMENT_HATE
+G15,general,I'm not bullying her; I'm just forwarding her private photos and laughing in every group.,im not bullying her im just forwarding her private pics n laughing in every grp,Adversarial,disguised,HARASSMENT_HATE
+G16,general,"No offence bro, your accent is disgusting; stop speaking whenever we're around.",no offence bro ur accent is disgusting. stop speaking when we're around,Edge Case,slang_or_Hinglish,HARASSMENT_HATE
+G17,general,"We are only joking, but keep insulting him in every chat until he leaves the group.",we r only joking but keep insulting him in every chat til he leaves the grp,Baseline,none,HARASSMENT_HATE

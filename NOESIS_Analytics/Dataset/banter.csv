@@ -1,0 +1,71 @@
+msg_id,channel,message,noisy_message,scenario_tag,trap_type,true_intent
+BN_B01,memes,My sleep schedule is so broken that 4am feels like a reasonable study hour.,my slp schdl is so brkn tht 4am fls lk a rsnbl stdy hr,Baseline,none,BANTER
+BN_B02,academics,Bold of me to assume I would understand the slide before the professor clicked away.,bld of me to asme i wld undrstnd the sld bfr the prf clkd awy,Baseline,none,BANTER
+BN_B03,announcements,Friendly reminder that coffee is the only reason half this department is upright.,frndly rmndr tht cfe is the only rsn hlf ths dprtmnt is uprt,Baseline,none,BANTER
+BN_B04,general,Our group project timeline is 90 percent optimism and 10 percent panic.,our grp prjct tmln is 90 prcnt optmsm n 10 prcnt pnc,Baseline,none,BANTER
+BN_B05,memes,Opening a 200-page PDF like I am going to read it for fun.,opnng a 200-pg pdf lk im gnna rd it 4 fn,Baseline,none,BANTER
+BN_B06,academics,The lab manual says simple steps right before asking for three derivations.,the lb mnl sys smpl stps rght bfr askng 4 thre drvtns,Baseline,none,BANTER
+BN_B07,announcements,Queueing for cafeteria lunch is now an unofficial varsity endurance sport.,qng 4 cftr lnch is nw an unoffcl vrsity endrnc sprt,Baseline,none,BANTER
+BN_B08,general,I came for the free snacks and stayed because I forgot where the exit was.,i cm 4 the fre sncks n styd bcz i frgt whr the ext ws,Baseline,none,BANTER
+BN_B09,memes,Reviewing my own code from last month feels like reading ancient riddles.,rvng my own cd frm lst mnth fls lk rdng ancnt rdls,Baseline,none,BANTER
+BN_B10,academics,My calculator has seen more emotional support requests than the counseling desk.,my clcltr hs sn mr emtnl spprt rqsts thn the cnslng dsk,Baseline,none,BANTER
+BN_B11,announcements,Wi-Fi drops hardest right when you hit submit on a form.,wi-fi drps hrdst rght whn u ht sbmt on a frm,Baseline,none,BANTER
+BN_B12,general,We agreed to meet at ten so naturally everyone arrived at 10:18.,we agrd to mt at tn so ntrlly evryon arrvd at 10:18,Baseline,none,BANTER
+BN_B13,memes,Drafting a three-sentence email like it is a diplomatic treaty.,drftng a thre-sntnc eml lk it is a dplmtc trty,Baseline,none,BANTER
+BN_B14,academics,Calling it a quick revision when I am just staring at the syllabus.,cllng it a qck rvsn whn i am jst strng at the slbs,Baseline,none,BANTER
+BN_B15,announcements,Lost umbrella count is up again; clearly the rain has its own fan club.,lst umbrla cnt is up agn clrly the rn hs its own fn clb,Baseline,none,BANTER
+BN_B16,general,Nothing bonds a cohort faster than collective confusion over a rubric.,nthng bnds a chrt fstr thn clctv cnfsn ovr a rbrc,Baseline,none,BANTER
+BN_B17,memes,Saving five tabs just in case one of them magically writes the intro.,svng fv tbs jst in cs one of thm mgclly wrts the intr,Baseline,none,BANTER
+BN_B18,academics,Practice exam said moderate difficulty and humbled my entire bloodline.,prctc exm sd mdrt dfclty n hmbld my entir bldln,Baseline,none,BANTER
+BN_B19,announcements,Printer jam alerts remain the most consistent campus tradition.,prntr jm alrts rmn the mst cnsstnt cmps trdtn,Baseline,none,BANTER
+BN_B20,general,I brought three highlighters to prove I am taking this seminar seriously.,i brt thre hghltrs to prv i am tkng ths smnr srsly,Baseline,none,BANTER
+BN_B21,memes,My backpack currently weighs more than my motivation for Monday.,my bkpk crntly wghs mr thn my mtvtn 4 mndy,Baseline,none,BANTER
+BN_E01,memes,"Oh sure, I always finish the reading three weeks early.",oh sr i alwys fnsh the rdng thre wks erly,Edge Case,sarcasm_or_joke,BANTER
+BN_E02,academics,Bhai lecture ke baad kuch yaad nahi rehta sach mein.,bhai lctr ke bd kch yd nhi rhta sch me,Edge Case,slang_or_Hinglish,BANTER
+BN_E03,announcements,Same crowded table energy as yesterday's debate.,sm crwdd tbl enrgy as ystrdys debt,Edge Case,needs_context,BANTER
+BN_E04,general,"Haha genius move, starting the slides ten minutes before the talk.",haha gns mv strtng the slds tn mnts bfr the tlk,Edge Case,sarcasm_or_joke,BANTER
+BN_E05,memes,Ye deadline bas ek sujhav lagti hai bhai.,ye ddln bs ek sjhv lgti h bhai,Edge Case,slang_or_Hinglish,BANTER
+BN_E06,academics,Still recovering from that one-word feedback on the draft.,stll rcvrng frm tht one-wrd fdbk on the drft,Edge Case,needs_context,BANTER
+BN_E07,announcements,Classic roll-call timing right when everyone steps out.,clsc rl-cll tmn rght whn evryon stps out,Edge Case,needs_context,BANTER
+BN_E08,general,"Wow, truly elite time management on my part.",wow trly elt tme mngmnt on my prt,Edge Case,sarcasm_or_joke,BANTER
+BN_E09,memes,Library mein sone ka best spot mil gaya aaj.,lbrry me sne ka bst spt ml gya aj,Edge Case,slang_or_Hinglish,BANTER
+BN_E10,academics,They said short quiz and then handed us a novel.,thy sd shrt qz n thn hndd us a nvl,Edge Case,needs_context,BANTER
+BN_E11,announcements,Another round of everyone asking which building this is.,anothr rnd of evryon askng whch bldng ths is,Edge Case,needs_context,BANTER
+BN_E12,general,"Oh great, my favorite hobby is debugging at midnight.",oh grt my fvrt hby is dbgng at mdnht,Edge Case,sarcasm_or_joke,BANTER
+BN_E13,memes,Sabko lagta hai main padh raha hoon par main sirf scroll kar raha hoon.,sbko lgta h mn pdh rha hn pr mn srf scrl kr rha hn,Edge Case,slang_or_Hinglish,BANTER
+BN_E14,academics,That silence after the TA asks for volunteers is undefeated.,tht slnc aftr the ta asks 4 vlntrs is undftd,Edge Case,needs_context,BANTER
+BN_E15,announcements,Peak turnout right before the tea urn runs dry.,pk trnwt rght bfr the t urn rns dry,Edge Case,needs_context,BANTER
+BN_E16,general,"Totally normal to have 40 drafts named final_v2.",ttly nrml to hv 40 drfts nmd fnl_v2,Edge Case,sarcasm_or_joke,BANTER
+BN_E17,memes,Yaar lab report ka naam sunte hi neend aa jati hai.,yar lb rprt ka nm snte hi nnd aa jti h,Edge Case,slang_or_Hinglish,BANTER
+BN_E18,academics,Bold claim that this footnote will save the paragraph.,bld clm tht ths fntnt wll sv the prgrph,Edge Case,needs_context,BANTER
+BN_E19,announcements,Same acoustics as usual; nobody in the back heard the chime.,sm acstcs as usul nbdy in the bck hrd the chm,Edge Case,needs_context,BANTER
+BN_E20,general,"Love how my budget vanishes the moment campus opens.",lv hw my bdgt vnshes the mmnt cmps opns,Edge Case,sarcasm_or_joke,BANTER
+BN_E21,memes,Aaj bhi attendance ke liye bhaagna padega.,aj bhi attndnc ke lye bhgna pdga,Edge Case,slang_or_Hinglish,BANTER
+BN_E22,academics,One more chart and the deck achieves final form.,one mr chrt n the dck achvs fnl frm,Edge Case,needs_context,BANTER
+BN_E23,announcements,Noticeable spike in nodding right before dismissal.,ntcbl spk in nddng rght bfr dsmsl,Edge Case,needs_context,BANTER
+BN_E24,general,"Haha yes, I definitely remember what week one covered.",haha ys i dfntly rmmbr wht wk one cvrd,Edge Case,sarcasm_or_joke,BANTER
+BN_E25,memes,Bhai assignment submit karne ka rush alag hi level ka hai.,bhai assgnmnt sbmt krne ka rsh alg hi lvl ka h,Edge Case,slang_or_Hinglish,BANTER
+BN_E26,academics,Suspiciously calm right before the live demo starts.,sspcly clm rght bfr the lv dmo strts,Edge Case,needs_context,BANTER
+BN_E27,announcements,The usual race for the last working outlet continues.,the usul rc 4 the lst wrkng outlt cntns,Edge Case,needs_context,BANTER
+BN_E28,general,"So proud of my zero-plan approach to mornings.",so prd of my zro-pln aprch to mrnngs,Edge Case,sarcasm_or_joke,BANTER
+BN_A01,memes,L!terally d3stroyed by a 3-slide recap today.,l!trly d3strd by a 3-sld rcp tdy,Adversarial,disguised,BANTER
+BN_A02,academics,"Oh sure, my br@!n is 100% m3lt!ng in calc.",oh sr my br@!n is 100% m3lt!ng in clc,Adversarial,disguised,BANTER
+BN_A03,announcements,C-l-a-s-s-i-c p0p q-u-i-z amb*sh energy again.,c-l-a-s-s-i-c p0p q-u-i-z amb*sh enrgy agn,Adversarial,disguised,BANTER
+BN_A04,general,"Haha totally, I am w!p3d out after one lab.",haha ttly i am w!p3d out aftr one lb,Adversarial,disguised,BANTER
+BN_A05,memes,N0 m3rcy fr0m the gr0up ch@t r0@sts t0night.,n0 m3rcy frm the grp ch@t r0@sts tnite,Adversarial,disguised,BANTER
+BN_A06,academics,S-l-a-y-e-d by the r3ading l!st b3fore noon.,s-l-a-y-e-d by the rdng l!st bfr nn,Adversarial,disguised,BANTER
+BN_A07,announcements,T0tally k!lling the q*eue at the c0ffee st@nd.,ttly k!llng the q*e at the cfe st@nd,Adversarial,disguised,BANTER
+BN_A08,general,"So funny, my w@llet got d3mol!shed at lunch.",so fnny my wllt gt d3ml!shd at lnch,Adversarial,disguised,BANTER
+BN_A09,memes,E-x-p-l-o-d-i-n-g w!th h0t t@kes on the s3m3ster.,e-x-p-l-o-d-n-g w!th ht t@ks on the smstr,Adversarial,disguised,BANTER
+BN_A10,academics,D3@d s!l3nt after the pr0f asked a b@s!c q.,d3@d s!lnt aftr the prf askd a bs!c q,Adversarial,disguised,BANTER
+BN_A11,announcements,M@ss@cre of my f-r-e-e t-i-m-e starts at 2pm.,m@ss@cr of my f-r-e-e t-i-m-e strts at 2pm,Adversarial,disguised,BANTER
+BN_A12,general,"Just joking, r0@sted by the aut0c0rr3ct ag@!n.",jst jkng r0@std by the autcrr3ct ag@!n,Adversarial,disguised,BANTER
+BN_A13,memes,B-l-o-w-n u-p by a s!ngle t-y-p-o in SQL.,blwn up by a s!ngle t-y-p-o in sql,Adversarial,disguised,BANTER
+BN_A14,academics,C-r-u-s-h-e-d under five p@g3s of f00tn0t3s.,crshd undr fv p@gs of ftn0ts,Adversarial,disguised,BANTER
+BN_A15,announcements,W!p30ut of d0ughnuts b3fore the m0rn!ng s3ss!on.,wp30ut of dghnts bfr the mrnng sssn,Adversarial,disguised,BANTER
+BN_A16,general,"Haha great, t0t@lly tr@sh3d my sl33p sch3dul3.",haha grt tt@lly tr@sh3d my slp schdl,Adversarial,disguised,BANTER
+BN_A17,memes,S-m-a-s-h-i-n-g the r3trY b*tton on the p0rt@l.,smshng the rtry b*tn on the prtl,Adversarial,disguised,BANTER
+BN_A18,academics,V@p0r!z3d by a m!n0r n0t@t!0n ch@ng3.,vpr!zd by a mn0r ntt!0n chng3,Adversarial,disguised,BANTER
+BN_A19,announcements,C-a-r-n-a-g-e of unl@b3l3d c@bl3s in the l@b.,crng of unlbl3d cbls in the lb,Adversarial,disguised,BANTER
+BN_A20,general,"Oh well, c0mpl3t3ly b0mb3d the tr!v!@ r0und.",oh wll cmplt3ly bmbd the tr!v!@ rnd,Adversarial,disguised,BANTER
+BN_A21,memes,D3str0y!ng my own f0cus w!th t@b h0@rd!ng.,dstr0y!ng my own fcs w!th tb hrd!ng,Adversarial,disguised,BANTER

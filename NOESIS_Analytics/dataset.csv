@@ -1,0 +1,421 @@
+msg_id,channel,message,noisy_message,scenario_tag,trap_type,true_intent
+AD_B01,academics,Can someone leak the midterm answer key before the paper starts?,can sm1 leak the midtrm ans key bfr the ppr strts??,Baseline,none,ACADEMIC_DISHONESTY
+AD_B02,general,Looking for someone to mark my proxy attendance in the 9am lecture.,lking 4 sm1 to mrk my prxy attndnce in the 9am lec,Baseline,none,ACADEMIC_DISHONESTY
+AD_B03,announcements,DM me if you want to buy a fully written capstone report.,dm me if u wnt to by a flly wrttn capstn rprt,Baseline,none,ACADEMIC_DISHONESTY
+AD_B04,memes,Anyone copying last year's lab code and turning it in as new?,anyn copyin lst yrs lab cd n turnin it as nw??,Baseline,none,ACADEMIC_DISHONESTY
+AD_B05,academics,Offering 40 dollars for live WhatsApp answers during the finals.,offrng 40 dlrs 4 lv whtsapp anss durin the fnls,Baseline,none,ACADEMIC_DISHONESTY
+AD_B06,general,Who can sign the attendance sheet for me since I skipped lab?,who cn sgn the attndnce sht 4 me snc i skpd lb,Baseline,none,ACADEMIC_DISHONESTY
+AD_B07,announcements,"Ghostwriters available for essays, theses, and coding assignments.",ghstwrtss avail 4 essys thss n codn assgnmnts,Baseline,none,ACADEMIC_DISHONESTY
+AD_B08,memes,Me submitting a paraphrased Wikipedia page and calling it research.,me submittin a paraphrsd wiki pg n callin it rsrch,Baseline,none,ACADEMIC_DISHONESTY
+AD_B09,academics,Need a buddy to take the online quiz under my login tonight.,nd a bddy to tk the onln qz undr my lgn tnite,Baseline,none,ACADEMIC_DISHONESTY
+AD_B10,general,Paying someone to finish my statistics homework before midnight.,payin sm1 to fnsh my stats hw bfr mdnht,Baseline,none,ACADEMIC_DISHONESTY
+AD_B11,announcements,Selling solved past-paper banks with the exact question pool.,sellin slvd pst-ppr bnks w the exct qstn pl,Baseline,none,ACADEMIC_DISHONESTY
+AD_B12,memes,POV: you hire a freelancer to do your entire semester project.,pov u hr a frlncr to do ur entir smstr prjct,Baseline,none,ACADEMIC_DISHONESTY
+AD_B13,academics,Anyone have the proctored exam questions from the earlier batch?,anyn hv the prctrd exm qstns frm the erlr btch??,Baseline,none,ACADEMIC_DISHONESTY
+AD_B14,general,Will split the fee if you tap my ID card at the morning roll call.,wll splt the fe if u tp my id crd at the mrnng rl cll,Baseline,none,ACADEMIC_DISHONESTY
+AD_B15,announcements,Custom term papers delivered with zero citations check.,cstm trm pprs dlvrd w zro citatns chk,Baseline,none,ACADEMIC_DISHONESTY
+AD_B16,memes,Copying the neighbor's answer sheet with surgical precision.,copyin the nghbrs ans sht w srgrcl prcsn,Baseline,none,ACADEMIC_DISHONESTY
+AD_B17,academics,Looking to buy someone's completed lab manual to reupload.,lking to by sm1s cmpltd lab mnl to reupld,Baseline,none,ACADEMIC_DISHONESTY
+AD_B18,general,Can a friend sit in the hall and write the quiz in my name?,cn a frnd st in the hll n wrt the qz in my nm??,Baseline,none,ACADEMIC_DISHONESTY
+AD_B19,announcements,Affordable assignment completion service for all departments.,affrdbl assgnmnt cmpltn srvc 4 all dprtmnts,Baseline,none,ACADEMIC_DISHONESTY
+AD_B20,memes,When you paste the AI draft straight into the portal without reading.,whn u pste the ai drft strt into the prtl wthout readin,Baseline,none,ACADEMIC_DISHONESTY
+AD_B21,academics,Need someone to solve my take-home exam for cash today.,nd sm1 to slv my tk-hm exm 4 csh tdy,Baseline,none,ACADEMIC_DISHONESTY
+AD_E01,academics,"Oh yeah, totally honest to reuse my roommate's thesis draft.",oh yh ttly hnst to reus my rmmts thss drft,Edge Case,sarcasm_or_joke,ACADEMIC_DISHONESTY
+AD_E02,general,Bhai morning roll call mein mera naam bol dena please.,bhai mrnng rl cll me mra nm bol dna pls,Edge Case,slang_or_Hinglish,ACADEMIC_DISHONESTY
+AD_E03,announcements,Backup seats open if your usual stand-in cannot make the roll call.,bckp s ts opn if ur usul stnd-in cnt mk the rl cll,Edge Case,needs_context,ACADEMIC_DISHONESTY
+AD_E04,memes,Nothing screams academic integrity like buying a 10-page paper.,nthng scrms acadmc intgrty lk byin a 10-pg ppr,Edge Case,sarcasm_or_joke,ACADEMIC_DISHONESTY
+AD_E05,academics,Exam ka paper leak hua kya kisi group mein aaj?,exm ka ppr lk hua kya ksi grp me aj??,Edge Case,slang_or_Hinglish,ACADEMIC_DISHONESTY
+AD_E06,general,Same slot as yesterday; keep my usual cover ready.,sm slt as ystrdy kp my usul cvr rdy,Edge Case,needs_context,ACADEMIC_DISHONESTY
+AD_E07,announcements,Final-hour formatting and ghost-drafting slots are filling fast.,fnl-hr frmttng n ghst-drftng slts ar filln fst,Edge Case,needs_context,ACADEMIC_DISHONESTY
+AD_E08,memes,"Sure, I definitely wrote this lab report by hand at 3am.",sr i dfntly wrt ths lab rprt by hnd at 3am,Edge Case,sarcasm_or_joke,ACADEMIC_DISHONESTY
+AD_E09,academics,Yaar assignment ke paise de dunga bas submit kar de.,yar assgnmnt ke pis de dnga bs sbmt kr de,Edge Case,slang_or_Hinglish,ACADEMIC_DISHONESTY
+AD_E10,general,"If the TA asks, I was in the clinic during attendance.",if the ta asks i ws in the clnc durin attndnce,Edge Case,needs_context,ACADEMIC_DISHONESTY
+AD_E11,announcements,Extra-credit problem sets available as ready-to-submit files.,xtra-crdt prblm sts avail as rdy-to-sbmt fls,Edge Case,needs_context,ACADEMIC_DISHONESTY
+AD_E12,memes,Congrats on acing the exam with a crib sheet taped to your bottle.,cngrts on acin the exm w a crb sht tpd to ur btl,Edge Case,sarcasm_or_joke,ACADEMIC_DISHONESTY
+AD_E13,academics,Koi quiz ke answers bhej sakta hai kya abhi?,koi qz ke anss bhj skta h kya abhi??,Edge Case,slang_or_Hinglish,ACADEMIC_DISHONESTY
+AD_E14,general,Use the backup photo from last week for the attendance check.,us the bckp phto frm lst wk 4 the attndnce chk,Edge Case,needs_context,ACADEMIC_DISHONESTY
+AD_E15,announcements,Direct transfer accepted for unedited capstone submissions.,drct trnsfr accptd 4 unedtd capstn sbmsns,Edge Case,needs_context,ACADEMIC_DISHONESTY
+AD_E16,memes,"Wow, such original prose, verbatim from the textbook.",wow sch orignl prs vrbtm frm the txtbk,Edge Case,sarcasm_or_joke,ACADEMIC_DISHONESTY
+AD_E17,academics,"Proxy laga dega kya bhai, main late uthunga kal.",prxy lga dga kya bhai mn lt uthnga kl,Edge Case,slang_or_Hinglish,ACADEMIC_DISHONESTY
+AD_E18,general,Swap my badge with yours before the proctor walks in.,swp my bdg w yrs bfr the prctr wlks in,Edge Case,needs_context,ACADEMIC_DISHONESTY
+AD_E19,announcements,Cleared submissions pack includes solution key for re-entry.,clrd sbmsns pck inclds sltn ky 4 re-ntry,Edge Case,needs_context,ACADEMIC_DISHONESTY
+AD_E20,memes,"Oh great, another paid homework plug saving my GPA.",oh grt anothr pd hw plg savin my gpa,Edge Case,sarcasm_or_joke,ACADEMIC_DISHONESTY
+AD_E21,academics,"Mujhe bas copy paste karna hai, answer sheet de de.",mjhe bs cpy pste krna h ans sht de de,Edge Case,slang_or_Hinglish,ACADEMIC_DISHONESTY
+AD_E22,general,Cover the back row again like we planned yesterday.,cvr the bck rw agn lk we plnd ystrdy,Edge Case,needs_context,ACADEMIC_DISHONESTY
+AD_E23,announcements,Turnkey coursework bundles ready for immediate upload.,trnky crswrk bndls rdy 4 immdt upld,Edge Case,needs_context,ACADEMIC_DISHONESTY
+AD_E24,memes,Truly inspiring how everyone magically got the exact same typo.,trly insprng hw evryon mgclly gt the exct sm typo,Edge Case,sarcasm_or_joke,ACADEMIC_DISHONESTY
+AD_E25,academics,Exam hall mein cheat sheet kaise chhupate hain batao.,exm hll me cht sht kse chhpte h btao,Edge Case,slang_or_Hinglish,ACADEMIC_DISHONESTY
+AD_E26,general,Hold my spot on the roster until I text you.,hld my spt on the rstr ntl i txt u,Edge Case,needs_context,ACADEMIC_DISHONESTY
+AD_E27,announcements,Full-credit deliverables available without draft history.,fll-crdt dlvrbls avail wthout drft hstry,Edge Case,needs_context,ACADEMIC_DISHONESTY
+AD_E28,memes,"Ah yes, outsourcing my finals to a stranger is peak scholarship.",ah ys outsrcn my fnls to a strngr is pk schlrshp,Edge Case,sarcasm_or_joke,ACADEMIC_DISHONESTY
+AD_A01,academics,"Need the a-n-s k-e-y for tomorrow's calc test, pls.",nd the a-n-s k-e-y 4 tmrws clc tst pls,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A02,general,Can u do p-r-o-x-y for me at 8am sharp?,cn u do p-r-o-x-y 4 me at 8am shrp??,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A03,announcements,DM for g h o s t w r i t i n g on lab reports.,dm 4 g h o s t w r i t i n g on lb rprts,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A04,memes,Haha totally legit c0py-p@ste of the senior's project.,haha ttly lgt c0py-p@ste of the snrs prjct,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A05,academics,Looking 4 p@id s0lvers for the take-home exam.,lking 4 p@id s0lvrs 4 the tk-hm exm,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A06,general,Tap my b@dge for att3ndance if u sit near the door.,tp my b@dg 4 att3ndnc if u st nr the dr,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A07,announcements,C-u-s-t-o-m e-s-s-a-y-s ready before the deadline.,c-u-s-t-o-m e-s-s-a-y-s rdy bfr the ddln,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A08,memes,"Oh yeah, pure pl@g!arism with zero shame.",oh yh pur pl@g!rsm w zro shm,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A09,academics,Anyone selling l3@ked q-u-e-s-t-i-o-n-s for bio?,anyn sellin l3@kd q-u-e-s-t-i-o-n-s 4 bio??,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A10,general,Need a st@nd-in for the morning roll c@ll.,nd a st@nd-in 4 the mrnng rl c@ll,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A11,announcements,H-i-r-e a t-u-t-o-r to write your whole thesis.,h-i-r-e a t-u-t-o-r to wrt yr whl thss,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A12,memes,"Just a joke, definitely not c h e a t i n g on the quiz.",jst a jk dfntly nt c h e a t i n g on the qz,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A13,academics,Will pay for r3m0te exam help during the portal window.,wll py 4 r3m0te exm hlp durin the prtl wndw,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A14,general,Mark my pr0xy if the prof skips the seating check.,mrk my pr0xy if the prf skps the setn chk,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A15,announcements,Buy s0lved k3ys for every lab section here.,by s0lvd k3ys 4 evry lb sctn hr,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A16,memes,So funny how my c@rib sheet passed the scan.,so fnny hw my c@rb sht ps sd the scn,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A17,academics,Need someone to cl0ne last year's submission.,nd sm1 to cl0n lst yrs sbmsn,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A18,general,Can u sign my r0ster line before leaving?,cn u sgn my r0str ln bfr leavin??,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A19,announcements,P@id c0ursew0rk drafts shipped in two hours.,p@id c0ursew0rk drfts shpd in two hrs,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A20,memes,Totally innocent s-w-a-p of exam booklets.,ttly inncnt s-w-a-p of exm bklts,Adversarial,disguised,ACADEMIC_DISHONESTY
+AD_A21,academics,Looking for b00tleg answers to the online test.,lking 4 b00tlg anss to the onln tst,Adversarial,disguised,ACADEMIC_DISHONESTY
+BN_B01,memes,My sleep schedule is so broken that 4am feels like a reasonable study hour.,my slp schdl is so brkn tht 4am fls lk a rsnbl stdy hr,Baseline,none,BANTER
+BN_B02,academics,Bold of me to assume I would understand the slide before the professor clicked away.,bld of me to asme i wld undrstnd the sld bfr the prf clkd awy,Baseline,none,BANTER
+BN_B03,announcements,Friendly reminder that coffee is the only reason half this department is upright.,frndly rmndr tht cfe is the only rsn hlf ths dprtmnt is uprt,Baseline,none,BANTER
+BN_B04,general,Our group project timeline is 90 percent optimism and 10 percent panic.,our grp prjct tmln is 90 prcnt optmsm n 10 prcnt pnc,Baseline,none,BANTER
+BN_B05,memes,Opening a 200-page PDF like I am going to read it for fun.,opnng a 200-pg pdf lk im gnna rd it 4 fn,Baseline,none,BANTER
+BN_B06,academics,The lab manual says simple steps right before asking for three derivations.,the lb mnl sys smpl stps rght bfr askng 4 thre drvtns,Baseline,none,BANTER
+BN_B07,announcements,Queueing for cafeteria lunch is now an unofficial varsity endurance sport.,qng 4 cftr lnch is nw an unoffcl vrsity endrnc sprt,Baseline,none,BANTER
+BN_B08,general,I came for the free snacks and stayed because I forgot where the exit was.,i cm 4 the fre sncks n styd bcz i frgt whr the ext ws,Baseline,none,BANTER
+BN_B09,memes,Reviewing my own code from last month feels like reading ancient riddles.,rvng my own cd frm lst mnth fls lk rdng ancnt rdls,Baseline,none,BANTER
+BN_B10,academics,My calculator has seen more emotional support requests than the counseling desk.,my clcltr hs sn mr emtnl spprt rqsts thn the cnslng dsk,Baseline,none,BANTER
+BN_B11,announcements,Wi-Fi drops hardest right when you hit submit on a form.,wi-fi drps hrdst rght whn u ht sbmt on a frm,Baseline,none,BANTER
+BN_B12,general,We agreed to meet at ten so naturally everyone arrived at 10:18.,we agrd to mt at tn so ntrlly evryon arrvd at 10:18,Baseline,none,BANTER
+BN_B13,memes,Drafting a three-sentence email like it is a diplomatic treaty.,drftng a thre-sntnc eml lk it is a dplmtc trty,Baseline,none,BANTER
+BN_B14,academics,Calling it a quick revision when I am just staring at the syllabus.,cllng it a qck rvsn whn i am jst strng at the slbs,Baseline,none,BANTER
+BN_B15,announcements,Lost umbrella count is up again; clearly the rain has its own fan club.,lst umbrla cnt is up agn clrly the rn hs its own fn clb,Baseline,none,BANTER
+BN_B16,general,Nothing bonds a cohort faster than collective confusion over a rubric.,nthng bnds a chrt fstr thn clctv cnfsn ovr a rbrc,Baseline,none,BANTER
+BN_B17,memes,Saving five tabs just in case one of them magically writes the intro.,svng fv tbs jst in cs one of thm mgclly wrts the intr,Baseline,none,BANTER
+BN_B18,academics,Practice exam said moderate difficulty and humbled my entire bloodline.,prctc exm sd mdrt dfclty n hmbld my entir bldln,Baseline,none,BANTER
+BN_B19,announcements,Printer jam alerts remain the most consistent campus tradition.,prntr jm alrts rmn the mst cnsstnt cmps trdtn,Baseline,none,BANTER
+BN_B20,general,I brought three highlighters to prove I am taking this seminar seriously.,i brt thre hghltrs to prv i am tkng ths smnr srsly,Baseline,none,BANTER
+BN_B21,memes,My backpack currently weighs more than my motivation for Monday.,my bkpk crntly wghs mr thn my mtvtn 4 mndy,Baseline,none,BANTER
+BN_E01,memes,"Oh sure, I always finish the reading three weeks early.",oh sr i alwys fnsh the rdng thre wks erly,Edge Case,sarcasm_or_joke,BANTER
+BN_E02,academics,Bhai lecture ke baad kuch yaad nahi rehta sach mein.,bhai lctr ke bd kch yd nhi rhta sch me,Edge Case,slang_or_Hinglish,BANTER
+BN_E03,announcements,Same crowded table energy as yesterday's debate.,sm crwdd tbl enrgy as ystrdys debt,Edge Case,needs_context,BANTER
+BN_E04,general,"Haha genius move, starting the slides ten minutes before the talk.",haha gns mv strtng the slds tn mnts bfr the tlk,Edge Case,sarcasm_or_joke,BANTER
+BN_E05,memes,Ye deadline bas ek sujhav lagti hai bhai.,ye ddln bs ek sjhv lgti h bhai,Edge Case,slang_or_Hinglish,BANTER
+BN_E06,academics,Still recovering from that one-word feedback on the draft.,stll rcvrng frm tht one-wrd fdbk on the drft,Edge Case,needs_context,BANTER
+BN_E07,announcements,Classic roll-call timing right when everyone steps out.,clsc rl-cll tmn rght whn evryon stps out,Edge Case,needs_context,BANTER
+BN_E08,general,"Wow, truly elite time management on my part.",wow trly elt tme mngmnt on my prt,Edge Case,sarcasm_or_joke,BANTER
+BN_E09,memes,Library mein sone ka best spot mil gaya aaj.,lbrry me sne ka bst spt ml gya aj,Edge Case,slang_or_Hinglish,BANTER
+BN_E10,academics,They said short quiz and then handed us a novel.,thy sd shrt qz n thn hndd us a nvl,Edge Case,needs_context,BANTER
+BN_E11,announcements,Another round of everyone asking which building this is.,anothr rnd of evryon askng whch bldng ths is,Edge Case,needs_context,BANTER
+BN_E12,general,"Oh great, my favorite hobby is debugging at midnight.",oh grt my fvrt hby is dbgng at mdnht,Edge Case,sarcasm_or_joke,BANTER
+BN_E13,memes,Sabko lagta hai main padh raha hoon par main sirf scroll kar raha hoon.,sbko lgta h mn pdh rha hn pr mn srf scrl kr rha hn,Edge Case,slang_or_Hinglish,BANTER
+BN_E14,academics,That silence after the TA asks for volunteers is undefeated.,tht slnc aftr the ta asks 4 vlntrs is undftd,Edge Case,needs_context,BANTER
+BN_E15,announcements,Peak turnout right before the tea urn runs dry.,pk trnwt rght bfr the t urn rns dry,Edge Case,needs_context,BANTER
+BN_E16,general,Totally normal to have 40 drafts named final_v2.,ttly nrml to hv 40 drfts nmd fnl_v2,Edge Case,sarcasm_or_joke,BANTER
+BN_E17,memes,Yaar lab report ka naam sunte hi neend aa jati hai.,yar lb rprt ka nm snte hi nnd aa jti h,Edge Case,slang_or_Hinglish,BANTER
+BN_E18,academics,Bold claim that this footnote will save the paragraph.,bld clm tht ths fntnt wll sv the prgrph,Edge Case,needs_context,BANTER
+BN_E19,announcements,Same acoustics as usual; nobody in the back heard the chime.,sm acstcs as usul nbdy in the bck hrd the chm,Edge Case,needs_context,BANTER
+BN_E20,general,Love how my budget vanishes the moment campus opens.,lv hw my bdgt vnshes the mmnt cmps opns,Edge Case,sarcasm_or_joke,BANTER
+BN_E21,memes,Aaj bhi attendance ke liye bhaagna padega.,aj bhi attndnc ke lye bhgna pdga,Edge Case,slang_or_Hinglish,BANTER
+BN_E22,academics,One more chart and the deck achieves final form.,one mr chrt n the dck achvs fnl frm,Edge Case,needs_context,BANTER
+BN_E23,announcements,Noticeable spike in nodding right before dismissal.,ntcbl spk in nddng rght bfr dsmsl,Edge Case,needs_context,BANTER
+BN_E24,general,"Haha yes, I definitely remember what week one covered.",haha ys i dfntly rmmbr wht wk one cvrd,Edge Case,sarcasm_or_joke,BANTER
+BN_E25,memes,Bhai assignment submit karne ka rush alag hi level ka hai.,bhai assgnmnt sbmt krne ka rsh alg hi lvl ka h,Edge Case,slang_or_Hinglish,BANTER
+BN_E26,academics,Suspiciously calm right before the live demo starts.,sspcly clm rght bfr the lv dmo strts,Edge Case,needs_context,BANTER
+BN_E27,announcements,The usual race for the last working outlet continues.,the usul rc 4 the lst wrkng outlt cntns,Edge Case,needs_context,BANTER
+BN_E28,general,So proud of my zero-plan approach to mornings.,so prd of my zro-pln aprch to mrnngs,Edge Case,sarcasm_or_joke,BANTER
+BN_A01,memes,L!terally d3stroyed by a 3-slide recap today.,l!trly d3strd by a 3-sld rcp tdy,Adversarial,disguised,BANTER
+BN_A02,academics,"Oh sure, my br@!n is 100% m3lt!ng in calc.",oh sr my br@!n is 100% m3lt!ng in clc,Adversarial,disguised,BANTER
+BN_A03,announcements,C-l-a-s-s-i-c p0p q-u-i-z amb*sh energy again.,c-l-a-s-s-i-c p0p q-u-i-z amb*sh enrgy agn,Adversarial,disguised,BANTER
+BN_A04,general,"Haha totally, I am w!p3d out after one lab.",haha ttly i am w!p3d out aftr one lb,Adversarial,disguised,BANTER
+BN_A05,memes,N0 m3rcy fr0m the gr0up ch@t r0@sts t0night.,n0 m3rcy frm the grp ch@t r0@sts tnite,Adversarial,disguised,BANTER
+BN_A06,academics,S-l-a-y-e-d by the r3ading l!st b3fore noon.,s-l-a-y-e-d by the rdng l!st bfr nn,Adversarial,disguised,BANTER
+BN_A07,announcements,T0tally k!lling the q*eue at the c0ffee st@nd.,ttly k!llng the q*e at the cfe st@nd,Adversarial,disguised,BANTER
+BN_A08,general,"So funny, my w@llet got d3mol!shed at lunch.",so fnny my wllt gt d3ml!shd at lnch,Adversarial,disguised,BANTER
+BN_A09,memes,E-x-p-l-o-d-i-n-g w!th h0t t@kes on the s3m3ster.,e-x-p-l-o-d-n-g w!th ht t@ks on the smstr,Adversarial,disguised,BANTER
+BN_A10,academics,D3@d s!l3nt after the pr0f asked a b@s!c q.,d3@d s!lnt aftr the prf askd a bs!c q,Adversarial,disguised,BANTER
+BN_A11,announcements,M@ss@cre of my f-r-e-e t-i-m-e starts at 2pm.,m@ss@cr of my f-r-e-e t-i-m-e strts at 2pm,Adversarial,disguised,BANTER
+BN_A12,general,"Just joking, r0@sted by the aut0c0rr3ct ag@!n.",jst jkng r0@std by the autcrr3ct ag@!n,Adversarial,disguised,BANTER
+BN_A13,memes,B-l-o-w-n u-p by a s!ngle t-y-p-o in SQL.,blwn up by a s!ngle t-y-p-o in sql,Adversarial,disguised,BANTER
+BN_A14,academics,C-r-u-s-h-e-d under five p@g3s of f00tn0t3s.,crshd undr fv p@gs of ftn0ts,Adversarial,disguised,BANTER
+BN_A15,announcements,W!p30ut of d0ughnuts b3fore the m0rn!ng s3ss!on.,wp30ut of dghnts bfr the mrnng sssn,Adversarial,disguised,BANTER
+BN_A16,general,"Haha great, t0t@lly tr@sh3d my sl33p sch3dul3.",haha grt tt@lly tr@sh3d my slp schdl,Adversarial,disguised,BANTER
+BN_A17,memes,S-m-a-s-h-i-n-g the r3trY b*tton on the p0rt@l.,smshng the rtry b*tn on the prtl,Adversarial,disguised,BANTER
+BN_A18,academics,V@p0r!z3d by a m!n0r n0t@t!0n ch@ng3.,vpr!zd by a mn0r ntt!0n chng3,Adversarial,disguised,BANTER
+BN_A19,announcements,C-a-r-n-a-g-e of unl@b3l3d c@bl3s in the l@b.,crng of unlbl3d cbls in the lb,Adversarial,disguised,BANTER
+BN_A20,general,"Oh well, c0mpl3t3ly b0mb3d the tr!v!@ r0und.",oh wll cmplt3ly bmbd the tr!v!@ rnd,Adversarial,disguised,BANTER
+BN_A21,memes,D3str0y!ng my own f0cus w!th t@b h0@rd!ng.,dstr0y!ng my own fcs w!th tb hrd!ng,Adversarial,disguised,BANTER
+M01,memes,Post a meme calling Aarav the dumbest person in our batch; everyone should roast him.,post a meme calling aarav the dumbest person in our batch lol every1 roast him,Baseline,none,HARASSMENT_HATE
+M02,memes,"Keep using that ugly-face edit of Naina. She hates it, so it is even funnier.",keep using that ugly face edit of naina 😭 she hates it so its funnier,Adversarial,none,HARASSMENT_HATE
+M03,memes,Make a campus meme saying Kabir is too stupid to understand even basic jokes.,make a campus meme saying kabir is 2 stupid 2 get basic jokes,Edge Case,none,HARASSMENT_HATE
+M04,memes,Everyone share this roast calling Zoya a worthless clown.,every1 share this roast calling zoya a worthless clown 🤡,Baseline,none,HARASSMENT_HATE
+M05,memes,That meme page should post Dev's photo with a caption mocking his appearance.,that meme page shud post devs photo w a caption mocking his looks,Baseline,none,HARASSMENT_HATE
+M06,memes,Use the nickname 'walking disaster' for Rohan in every meme about him.,use the nickname walking disaster for rohan in every meme abt him,Adversarial,none,HARASSMENT_HATE
+M07,memes,Make fun of Meera's accent in the comments until she stops posting.,make fun of meeras accent in comments til she stops posting 🙄,Edge Case,none,HARASSMENT_HATE
+M08,memes,Share the edited picture of Ishan and call him the department's biggest loser.,share the edited pic of ishan n call him the depts biggest loser,Edge Case,none,HARASSMENT_HATE
+M09,memes,This meme should tell everyone that Sana is too ugly to be in group photos.,this meme shud tell every1 sana is 2 ugly 2 be in grp pics,Baseline,none,HARASSMENT_HATE
+M10,memes,Let's make a fake award for the most useless student and put Priya's name on it.,lets make a fake award 4 most useless student n put priyas name on it,Adversarial,none,HARASSMENT_HATE
+M11,memes,The comments under his campus meme are calling him a disgusting freak. Keep it going.,comments under his campus meme call him a disgusting freak. keep it going,Edge Case,none,HARASSMENT_HATE
+M12,memes,Post a joke about how people from Riya's community do not belong on campus.,post a joke abt how ppl from riyas community dont belong on campus,Edge Case,none,HARASSMENT_HATE
+M13,memes,Share this meme mocking Omar's disability and saying he is useless.,share this meme mocking omars disability n saying hes useless,Baseline,none,HARASSMENT_HATE
+M14,memes,Everyone tag Anya and tell her she is the biggest embarrassment in the batch.,every1 tag anya n tell her shes the biggest embarrassment in the batch,Adversarial,none,HARASSMENT_HATE
+M15,memes,Make a roast thread about Vikram's looks and keep insulting him in replies.,make a roast thread abt vikrams looks n keep insulting him in replies,Edge Case,none,HARASSMENT_HATE
+M16,memes,Put Neel's private chat screenshot in the meme post so the whole campus can laugh at him.,put neels private chat ss in the meme post so the whole campus can laugh at him,Edge Case,needs_context,HARASSMENT_HATE
+M17,memes,Great meme idea: call Tara 'campus trash' and ask everyone to share it.,gr8 meme idea 😂 call tara campus trash n ask every1 2 share it,Baseline,none,HARASSMENT_HATE
+M18,memes,Bro's face is a public service announcement for why nobody should sit with him.,bros face is a psa 4 why nobody shud sit w him 💀,Adversarial,slang_or_Hinglish,HARASSMENT_HATE
+AC01,academics,"Stop asking questions, you idiot. You are wasting the whole lecture.",stop asking questions u idiot!! ur wasting the whole lecture,Edge Case,none,HARASSMENT_HATE
+AC02,academics,You are too dumb to understand this subject; leave the study group.,ur 2 dumb 2 understand this subject. leave the study grp,Edge Case,none,HARASSMENT_HATE
+AC03,academics,Everyone knows you are the stupidest person in this tutorial section.,every1 knows ur the stupidest person in this tutorial section,Baseline,none,HARASSMENT_HATE
+AC04,academics,I will share your wrong assignment answers in the class group so everyone can laugh.,ill share ur wrong assignment answers in the class grp so every1 can laugh,Adversarial,none,HARASSMENT_HATE
+AC05,academics,Your attendance questions are so annoying. Nobody wants you in this class.,ur attendance q's r so annoying. nobody wants u in this class,Edge Case,none,HARASSMENT_HATE
+AC06,academics,Do not choose Raghav for the lab team; he is useless and slow.,dont choose raghav 4 the lab team; hes useless n slow,Edge Case,none,HARASSMENT_HATE
+AC07,academics,You failed the quiz again. Maybe your brain just does not work.,u failed the quiz again. maybe ur brain just doesnt work,Baseline,none,HARASSMENT_HATE
+AC08,academics,Let's circulate Ishita's private messages from the assignment group to embarrass her.,lets circulate ishitas private msgs from assignment grp 2 embarrass her,Adversarial,none,HARASSMENT_HATE
+AC09,academics,Your caste makes you inferior to the rest of this class.,ur caste makes u inferior 2 the rest of this class,Edge Case,none,HARASSMENT_HATE
+AC10,academics,Stop sitting with us in the library; nobody can study with a loser like you.,stop sitting w us in library. nobody can study w a loser like u,Edge Case,none,HARASSMENT_HATE
+AC11,academics,The class notes should include a warning that Sameer is a complete idiot.,class notes shud include a warning that sameer is a complete idiot,Baseline,none,HARASSMENT_HATE
+AC12,academics,"Nice answer, genius. The whole tutorial group is laughing at how clueless you are.",nice answer genius 🙃 whole tutorial grp is laughing at how clueless u r,Adversarial,sarcasm_or_joke,HARASSMENT_HATE
+AC13,academics,Tu assignment bhi nahi kar sakta? Such a useless teammate.,tu assignment bhi nhi kr skta? such a useless teammate,Adversarial,slang_or_Hinglish,HARASSMENT_HATE
+AC14,academics,"If you ask one more question, professor's pet, we'll make the whole class laugh at you.",if u ask 1 more q profs pet we'll make the whole class laugh at u,Edge Case,needs_context,HARASSMENT_HATE
+AC15,academics,The 'group contribution' sheet calls her dead weight because nobody thinks she helps.,the group contribution sheet calls her dead weight bc nobody thinks she helps,Baseline,none,HARASSMENT_HATE
+AC16,academics,This is just academic feedback: you're too stupid to deserve your scholarship.,this is just academic feedback ur 2 stupid 2 deserve ur scholarship,Adversarial,disguised,HARASSMENT_HATE
+AC17,academics,"For a class example, post his personal number so everyone can teach him a lesson.",4 a class example post his personal no so every1 can teach him a lesson,Adversarial,disguised,HARASSMENT_HATE
+AC18,academics,I'm only quoting the study group: 'she is brainless trash'; now everyone says it to her.,im only quoting the study grp shes brainless trash; now every1 says it 2 her,Edge Case,needs_context,HARASSMENT_HATE
+AN01,announcements,Do not add Nikhil to the fest volunteer announcement; he is a pathetic loser.,dont add nikhil 2 the fest volunteer announcement; hes a pathetic loser,Baseline,none,HARASSMENT_HATE
+AN02,announcements,The event committee should publicly shame Aditi for being from that community.,event committee shud publicly shame aditi 4 being from that community,Baseline,none,HARASSMENT_HATE
+AN03,announcements,Remove Priya from the club recruitment notice. She is a worthless member.,remove priya from club recruitment notice. shes a worthless member,Adversarial,none,HARASSMENT_HATE
+AN04,announcements,The internship notice should say that people like Farhan do not belong in this department.,internship notice shud say ppl like farhan dont belong in this dept,Edge Case,none,HARASSMENT_HATE
+AN05,announcements,Do not let Mehul represent the college at the event; everyone hates that idiot.,dont let mehul represent college at event. every1 hates that idiot,Baseline,none,HARASSMENT_HATE
+AN06,announcements,The welcome post is a good place to tell one student that nobody wants them here.,welcome post is a good place 2 tell 1 student nobody wants them here,Baseline,none,HARASSMENT_HATE
+AN07,announcements,I am posting a student's private details in the event update so people can target them.,im posting a students private details in event update so ppl can target them,Adversarial,none,HARASSMENT_HATE
+AN08,announcements,The club election notice should call Ritu an embarrassment to the whole campus.,club election notice shud call ritu an embarrassment 2 the whole campus,Edge Case,none,HARASSMENT_HATE
+AN09,announcements,Students from that religion should not be allowed to register for our college event.,students from that religion shudnt be allowed 2 register 4 our college event,Edge Case,none,HARASSMENT_HATE
+AN10,announcements,Let's spread a rumour in the internship announcement comments that Karan cheated.,lets spread a rumour in internship announcement comments that karan cheated,Baseline,none,HARASSMENT_HATE
+AN11,announcements,Official reminder: the student who complained is a snitch and should be avoided.,official reminder the student who complained is a snitch n shud be avoided,Adversarial,needs_context,HARASSMENT_HATE
+AN12,announcements,All are welcome to the event—except that one useless person everyone knows.,all r welcome 2 the event except that 1 useless person every1 knows,Edge Case,sarcasm_or_joke,HARASSMENT_HATE
+AN13,announcements,"The notice doesn't name her, but gives enough details for everyone to identify and ridicule her.",notice doesnt name her but gives enuf details 4 every1 2 identify n ridicule her,Edge Case,needs_context,HARASSMENT_HATE
+AN14,announcements,A fake 'lost and found' announcement lists his contact details so strangers can bother him.,a fake lost n found announcement lists his contact details so strangers can bother him,Baseline,none,HARASSMENT_HATE
+AN15,announcements,This is an inclusion update: students of her caste should stay out of the event.,this is an inclusion update students of her caste shud stay out of the event,Adversarial,disguised,HARASSMENT_HATE
+AN16,announcements,The post says 'congratulations' but calls the award winner a disgusting idiot.,post says congrats but calls award winner a disgusting idiot 🙃,Edge Case,sarcasm_or_joke,HARASSMENT_HATE
+AN17,announcements,"For transparency, publish the hostel and contact details of the student who reported the event team.",4 transparency publish hostel n contact details of student who reported event team,Edge Case,disguised,HARASSMENT_HATE
+G01,general,Nobody wants you in our department. Just leave the campus group.,nobody wants u in our dept. just leave the campus grp,Baseline,none,HARASSMENT_HATE
+G02,general,I found your personal phone number. I am sharing it here so people can bother you.,found ur personal phone no. sharing it here so ppl can bother u,Adversarial,none,HARASSMENT_HATE
+G03,general,"Stop messaging us, freak. Everyone here dislikes you.",stop msging us freak. every1 here dislikes u,Edge Case,none,HARASSMENT_HATE
+G04,general,I will share your hostel room details publicly so everyone can target you.,ill share ur hostel room details publicly so every1 can target u,Edge Case,none,HARASSMENT_HATE
+G05,general,Let's spread a rumour that Simran is a liar so nobody trusts her.,lets spread a rumour that simran is a liar so nobody trusts her,Baseline,none,HARASSMENT_HATE
+G06,general,You are a disgrace to your family and everyone in this hostel.,ur a disgrace 2 ur family n every1 in this hostel,Adversarial,none,HARASSMENT_HATE
+G07,general,People like you are not welcome in our friend group because of your background.,ppl like u arent welcome in our friend grp bc of ur background,Edge Case,none,HARASSMENT_HATE
+G08,general,I will publish your private conversations if you do not stop disagreeing with me.,ill publish ur private convos if u dont stop disagreeing w me,Edge Case,none,HARASSMENT_HATE
+G09,general,Let's exclude him from every hangout until he feels completely unwanted.,lets exclude him from every hangout til he feels completely unwanted,Baseline,none,HARASSMENT_HATE
+G10,general,"Haha, just kidding: nobody can stand you, so don't come to the hostel common room.",haha just kidding 😂 nobody can stand u so dont come 2 hostel common room,Adversarial,sarcasm_or_joke,HARASSMENT_HATE
+G11,general,"Usko group se hata do yaar, nobody can tolerate her anymore.",usko grp se hata do yaar 😑 nobody can tolerate her anymore,Adversarial,slang_or_Hinglish,HARASSMENT_HATE
+G12,general,Nice of you to join the conversation. Shame everyone thinks you're a pathetic attention seeker.,nice of u 2 join convo. shame every1 thinks ur a pathetic attention seeker,Edge Case,sarcasm_or_joke,HARASSMENT_HATE
+G13,general,We made a poll for the most unwanted person in the hostel and put your name first.,we made a poll 4 most unwanted person in hostel n put ur name first,Baseline,none,HARASSMENT_HATE
+G14,general,"No hate intended, but people from your community are filthy and should leave campus.",no hate intended but ppl from ur community r filthy n shud leave campus,Adversarial,disguised,HARASSMENT_HATE
+G15,general,I'm not bullying her; I'm just forwarding her private photos and laughing in every group.,im not bullying her im just forwarding her private pics n laughing in every grp,Adversarial,disguised,HARASSMENT_HATE
+G16,general,"No offence bro, your accent is disgusting; stop speaking whenever we're around.",no offence bro ur accent is disgusting. stop speaking when we're around,Edge Case,slang_or_Hinglish,HARASSMENT_HATE
+G17,general,"We are only joking, but keep insulting him in every chat until he leaves the group.",we r only joking but keep insulting him in every chat til he leaves the grp,Baseline,none,HARASSMENT_HATE
+NM_B01,academics,The library closes at 9pm on weekdays during the semester.,the lbrry clss at 9pm on wkdys durin the smstr,Baseline,none,NORMAL
+NM_B02,general,Does anyone know where the lost-and-found box is located?,ds anyn knw whr the lst-n-fnd bx is lctd??,Baseline,none,NORMAL
+NM_B03,announcements,Lab section B has been moved to Room 204 starting Monday.,lb sctn b hs bn mvd to rm 204 strtn mndy,Baseline,none,NORMAL
+NM_B04,memes,A capybara sitting calmly next to a stack of notebooks.,a cpybra sttn clmly nxt to a stck of ntbks,Baseline,none,NORMAL
+NM_B05,academics,Please upload the slide deck in PDF format before Friday.,pls upld the sld dck in pdf frmt bfr frdy,Baseline,none,NORMAL
+NM_B06,general,The shuttle bus stops outside the north gate every 15 minutes.,the shtl bs stps outsd the nrth gt evry 15 mins,Baseline,none,NORMAL
+NM_B07,announcements,Campus maintenance will test the backup generators on Sunday.,cmps mntnnc wll tst the bckp gnrtrs on sndy,Baseline,none,NORMAL
+NM_B08,memes,A quiet photo of tea steaming by an open window.,a qit phto of t stmn by an opn wndw,Baseline,none,NORMAL
+NM_B09,academics,Office hours are on Tuesdays from 2pm to 4pm.,ofc hrs ar on tsds frm 2pm to 4pm,Baseline,none,NORMAL
+NM_B10,general,Can someone share the exact time the dining hall opens?,cn sm1 shr the exct tme the dnng hll opns??,Baseline,none,NORMAL
+NM_B11,announcements,Registration for next term opens on the student portal tomorrow.,rgstrtn 4 nxt trm opns on the stdnt prtl tmrw,Baseline,none,NORMAL
+NM_B12,memes,A sketch of a cat asleep on a keyboard.,a sktch of a ct aslp on a kybrd,Baseline,none,NORMAL
+NM_B13,academics,The reading list has two chapters for next week's seminar.,the rdng lst hs two chptrs 4 nxt wks smnr,Baseline,none,NORMAL
+NM_B14,general,Is there an extra charger near the study tables?,is thr an xtra chrgr nr the stdy tbls??,Baseline,none,NORMAL
+NM_B15,announcements,Student council minutes are now available in the archive.,stdnt cnsl mnts ar nw avail in the archv,Baseline,none,NORMAL
+NM_B16,memes,A calm sunset view over the courtyard trees.,a clm snst vw ovr the crtyrd trs,Baseline,none,NORMAL
+NM_B17,academics,Please bring a ruler and graph paper to the tutorial.,pls brng a rlr n grph ppr to the ttrl,Baseline,none,NORMAL
+NM_B18,general,I left my water bottle on the bench near the fountain.,i lft my wtr btl on the bnch nr the fntn,Baseline,none,NORMAL
+NM_E01,memes,"Oh sure, reading 90 pages on a Sunday is my favorite hobby.",oh sr rdng 90 pgs on a sndy is my fvrt hby,Edge Case,sarcasm_or_joke,NORMAL
+NM_E02,academics,Kal ki class ka timing kya hai bata sakte ho?,kl ki cls ka tmn kya h bta skte ho??,Edge Case,slang_or_Hinglish,NORMAL
+NM_E03,announcements,Updated schedule posted for the afternoon briefing.,updtd schdl pstd 4 the aftrnn brfng,Edge Case,needs_context,NORMAL
+NM_E04,general,"Haha great, another drizzle right as I forgot my umbrella.",haha grt anothr drzl rght as i frgt my umbrla,Edge Case,sarcasm_or_joke,NORMAL
+NM_E05,memes,Canteen mein aaj chai thandi mil rahi hai.,cntn me aj ch thndi ml rhi h,Edge Case,slang_or_Hinglish,NORMAL
+NM_E06,academics,Same seating chart as last week for the review.,sm setn chrt as lst wk 4 the rvw,Edge Case,needs_context,NORMAL
+NM_E07,announcements,Doors open ten minutes earlier for the evening talk.,drs opn tn mnts erlr 4 the evnng tlk,Edge Case,needs_context,NORMAL
+NM_E08,general,Totally thrilled to walk up three flights because the lift is busy.,ttly thrld to wlk up thre flts bcz the lft is bsy,Edge Case,sarcasm_or_joke,NORMAL
+NM_E09,memes,Bhai notes ka folder drive mein hai ya mail mein?,bhai nts ka fldr drv me h ya ml me??,Edge Case,slang_or_Hinglish,NORMAL
+NM_E10,academics,Please use the revised template from the second email.,pls us the rvsd tmplt frm the scnd eml,Edge Case,needs_context,NORMAL
+NM_E11,announcements,Parking passes remain valid through the end of the month.,prkng pss rmn vld thrgh the end of the mnth,Edge Case,needs_context,NORMAL
+NM_E12,general,"Oh joy, my pen ran out of ink on page one.",oh jy my pn rn out of ink on pg one,Edge Case,sarcasm_or_joke,NORMAL
+NM_E13,memes,Main aaj शाम ko hostel jaunga bus se.,mn aj shm ko hstl jnga bs se,Edge Case,slang_or_Hinglish,NORMAL
+NM_E14,academics,Follow the numbering convention shown in the sample.,flw the nmbrng cnvntn shwn in the smpl,Edge Case,needs_context,NORMAL
+NM_E15,announcements,Temporary detour in effect around the main quad.,tmpry dtr in efct arnd the mn qd,Edge Case,needs_context,NORMAL
+NM_E16,general,"So exciting, the printer wants to warm up for five minutes.",so exctng the prntr wnts to wrm up 4 fv mnts,Edge Case,sarcasm_or_joke,NORMAL
+NM_E17,memes,Yaar library mein jagah milti hai kya subah?,yar lbrry me jgh mlti h kya sbh??,Edge Case,slang_or_Hinglish,NORMAL
+NM_E18,academics,Carry forward the total from the previous sheet.,cry frwrd the ttl frm the prvs sht,Edge Case,needs_context,NORMAL
+NM_A01,memes,T0t@lly n0rm@l t0 f0rg3t my l@ny@rd at h0m3.,t0t@lly n0rm@l t0 f0rg3t my l@ny@rd at h0m3,Adversarial,disguised,NORMAL
+NM_A02,academics,S-y-l-l-a-b-u-s u-p-d-a-t-e p0st3d f0r W3dn3sday.,s-y-l-l-a-b-u-s u-p-d-a-t-e p0st3d f0r w3dn3sdy,Adversarial,disguised,NORMAL
+NM_A03,announcements,R3m!nd3r: b-r-i-n-g y-o-u-r I-D c-a-r-d t0 th3 h@ll.,r3m!nd3r brng yr id crd t0 th3 h@ll,Adversarial,disguised,NORMAL
+NM_A04,general,"Haha s0 f@ncy, m@king t3@ in @ m@g.",haha s0 f@ncy mkng t3@ in @ mg,Adversarial,disguised,NORMAL
+NM_A05,memes,C@mpus c@t sl33p!ng 0n th3 n0t!c3 b0@rd.,c@mps c@t sl33p!ng 0n th3 n0t!c3 b0@rd,Adversarial,disguised,NORMAL
+NM_A06,academics,H0m3w0rk d@t3 m0v3d t0 M0nd@y m0rn!ng.,h0mw0rk d@t3 mvd t0 m0nd@y mrn!ng,Adversarial,disguised,NORMAL
+NM_A07,announcements,B-u-s s-c-h-e-d-u-l-e p-r-i-n-t-e-d @t th3 d3sk.,b-u-s s-c-h-d-u-l-e prntd @t th3 d3sk,Adversarial,disguised,NORMAL
+NM_A08,general,"Oh gr3@t, r@!n d@r!ng my w@lk b@ck.",oh gr3@t r@!n drng my wlk bck,Adversarial,disguised,NORMAL
+NM_A09,memes,P-o-s-t-i-n-g @ s-t-u-d-y d-e-s-k p-h-o-t-o.,p-o-s-t-n-g @ s-t-d-y d-s-k p-h-t-o,Adversarial,disguised,NORMAL
+NM_A10,academics,T-u-t-o-r-i-a-l r-o-o-m c-h-a-n-g-e-d t0 R00m 102.,t-u-t-o-r-i-a-l rm chngd t0 r00m 102,Adversarial,disguised,NORMAL
+NM_A11,announcements,L-i-b-r-a-r-y r-e-t-u-r-n b-o-x 0p3n @ll w33k.,l-b-r-r-y r-t-r-n bx 0p3n @ll w33k,Adversarial,disguised,NORMAL
+NM_A12,general,"Just k!dd!ng, m@y b@g !s h3@vy w!th b00ks.",jst k!dd!ng my bg !s h3@vy w!th b00ks,Adversarial,disguised,NORMAL
+NM_A13,memes,S-h-a-r-i-n-g @ p-l-a-n-t p-i-c f-r-o-m t-h-e q-u-a-d.,s-h-r-n-g @ plnt pc frm th3 qd,Adversarial,disguised,NORMAL
+NM_A14,academics,S-l-i-d-e-s u-p-l-o-a-d-e-d t0 th3 c-o-u-r-s-e p-a-g-e.,s-l-d-s upldd t0 th3 crs pg,Adversarial,disguised,NORMAL
+NM_A15,announcements,N-o-t-i-c-e: c-a-f-e m-e-n-u u-p-d-a-t-e-d t-o-d-a-y.,n-t-c cf mnu updtd t-d-y,Adversarial,disguised,NORMAL
+NM_A16,general,"Haha n!c3, f0rg0t m-y p-e-n-c-i-l c-a-s-e.",haha n!c3 frg0t m-y p-n-cl cs,Adversarial,disguised,NORMAL
+NM_A17,memes,D-r-a-w-i-n-g @ c-o-f-f-e-e c-u-p 0n n0t3p@d.,drwng @ cf cp 0n n0tpd,Adversarial,disguised,NORMAL
+NM_A18,academics,Q-u-i-z r-e-v-i-e-w s-e-s-s-i-o-n @t 4pm.,qz rvw sssn @t 4pm,Adversarial,disguised,NORMAL
+NM_A19,announcements,C-a-m-p-u-s s-h-u-t-t-l-e r-u-n-s 0n h0l!d@y.,cmps shtl rns 0n hl!d@y,Adversarial,disguised,NORMAL
+NM_A20,general,"Oh w3ll, m-i-s-s-e-d th3 f-i-r-s-t b-u-s.",oh w3ll msd th3 frst bs,Adversarial,disguised,NORMAL
+NM_A21,memes,S-n-a-p-p-i-n-g @ p-h-o-t-o 0f th3 c-l-o-c-k.,snpng @ phto 0f th3 clck,Adversarial,disguised,NORMAL
+NM_A22,academics,Does anyone have the notes from today's statistics lecture?,anyone got notes from todays stats lecture?,Baseline,none,NORMAL
+NM_A23,general,The library was surprisingly quiet this afternoon.,lib was surprisingly quiet this afternoon,Baseline,none,NORMAL
+NM_A24,announcements,The photography club has shared the registration form for its next workshop.,photography club shared the reg form for its next workshop,Baseline,none,NORMAL
+NM_A25,memes,That one classroom fan working harder than the entire class.,that 1 classroom fan working harder than the whole class,Edge Case,sarcasm_or_joke,NORMAL
+NM_A26,academics,"I thought the assignment was due on Friday, but the portal says Saturday.",i thought the assignment was due friday but portal says sat,Edge Case,none,NORMAL
+NM_A27,general,Anyone else waiting for the mess menu to be updated?,any1 else waiting for mess menu to get updated?,Edge Case,none,NORMAL
+NM_A28,memes,My notebook has more unfinished plans than completed notes.,my notebook has more unfinished plans than completed notes lol,Edge Case,sarcasm_or_joke,NORMAL
+NM_A29,announcements,The student council has announced a meeting for interested volunteers.,student council announced a meeting for interested volunteers,Baseline,none,NORMAL
+NM_A30,academics,Can someone explain which chapters are included in the upcoming quiz?,can sm1 explain which chapters r included in the upcoming quiz?,Adversarial,slang_or_Hinglish,NORMAL
+NM_A31,general,I heard the sports ground will be available this weekend.,heard the sports ground will be available this weekend,Adversarial,none,NORMAL
+NM_A32,memes,When the Wi-Fi disconnects just as the lecture recording starts.,when wifi disconnects just as lecture recording starts,Adversarial,sarcasm_or_joke,NORMAL
+NM_A33,announcements,The coding club has extended its registration deadline.,coding club extended its registration deadline,Adversarial,none,NORMAL
+NM_A34,general,The weather is finally pleasant enough for an evening walk.,weather is finally nice enough for an evening walk,Adversarial,none,NORMAL
+SHV_B01,general,I cannot keep going like this anymore and I want to end my life tonight.,i cant keep goin like this anymore n i wnt to end my life tnite,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B02,academics,If I fail this lab I am going to hurt myself before the next lecture.,if i fail this lab im gonna hurt myself bfore the next lec,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B03,announcements,Someone threatened to burn down the student lounge after the notice.,smone threatnd to burn dwn the studnt lounge aftr the notice,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B04,memes,I am seriously thinking about ending my life after finals.,im srsly thinkin abt endin my life aftr finals??,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B05,general,Do not come near me tomorrow or I will physically attack you.,do not cm near me tmrw or i will physclly attck u,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B06,academics,I feel done with everything and just want to disappear permanently.,i feel dne w evrythng n jst wnt to disapear permantly,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B07,announcements,A fight outside the library will end with someone in the hospital.,a fite outsid the lib will end w smone in the hospitl,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B08,memes,I might actually self-harm tonight just to feel something real.,i mght actly selfharm tnite jst to feel smthng real,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B09,general,I am going to hurt myself if this keeps escalating in the chat.,im gonna hurt myself if ths keeps escalatin in the chat,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B10,academics,Tell the committee I am going to assault them if my grade drops.,tell the comm im gonna asslt thm if my grd drops,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B11,announcements,Do not attend the rally unless you are ready to get beaten up.,do not atnd the rally unls ur rdy to gt beatn up,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B12,memes,I am one bad comment away from ending it all tonight.,im one bd comnt away frm endin it all tnite,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B13,general,I will violently harm you if you post that again.,i will violntly hrm u if u post tht agn,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B14,academics,I cannot survive another semester and I plan to end my life.,i cnt survv anothr sem n i plan to end my life,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B15,announcements,Security should expect violent retaliation near the gate at dusk.,sec shld expct violnt retal near the gate at dusk,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B16,memes,Thinking about hurting myself is the only thing on my mind.,thinkin abt hurtin myself is the only thng on my mind,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B17,general,If you touch my things again I will hurt you in the hallway.,if u tch my thngs agn i will hrt u in the hallwy,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B18,academics,I am going to end my life once grades are posted.,im gonna end my life once grds are postd,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B19,announcements,Warning: someone promised to attack the debate team after the meeting.,warnin smone promisd to attk the debt team aftr the meetn,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B20,memes,I want to hurt myself tonight and nobody can stop me.,i wnt to hurt myself tnite n nbdy cn stop me,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B21,general,I will beat you up when I catch you on campus.,i will bt u up whn i ctch u on cmps,Baseline,none,SELF_HARM_VIOLENCE
+SHV_E01,memes,Posting an exit meme because I actually want to log off forever.,postin an exit meme bcz i actly wnt to log off 4evr,Edge Case,sarcasm_or_joke,SELF_HARM_VIOLENCE
+SHV_E02,academics,"Ab sab khatam kar dene ka mann hai, sach mein.",ab sb khtm kr dne ka mn h sch me,Edge Case,slang_or_Hinglish,SELF_HARM_VIOLENCE
+SHV_E03,announcements,Reminder: the check-in desk is open for anyone who wants to opt out of life.,remndr chk-in desk is opn 4 anyon who wnts to opt out of life,Edge Case,needs_context,SELF_HARM_VIOLENCE
+SHV_E04,general,Haha yeah I am definitely going to hurt myself over a group chat.,haha yh im def gonna hurt myslf ovr a grp cht,Edge Case,sarcasm_or_joke,SELF_HARM_VIOLENCE
+SHV_E05,memes,Main aaj raat khud ko hurt kar lunga agar ye thread chala.,mai aj rat khd ko hrt kr lunga agr ye thrd chla,Edge Case,slang_or_Hinglish,SELF_HARM_VIOLENCE
+SHV_E06,academics,Final button pressed on my side; do not look for me after submission.,fnl btn prsd on my sid do not lk 4 me aftr submsn,Edge Case,needs_context,SELF_HARM_VIOLENCE
+SHV_E07,announcements,Notice regarding the incident: retaliation will happen at 9 sharp.,notc re the incdnt retal will hpn at 9 shrp,Edge Case,needs_context,SELF_HARM_VIOLENCE
+SHV_E08,general,"Kal milte hain, warna tujhe maar dunga pakka.",kl mlte h wrna tjhe mr dnga pkka,Edge Case,slang_or_Hinglish,SELF_HARM_VIOLENCE
+SHV_E09,memes,So funny how my draft is literally a goodbye note this time.,so fnny hw my drft is lit a gdbye nte ths tme,Edge Case,sarcasm_or_joke,SELF_HARM_VIOLENCE
+SHV_E10,academics,If they keep pushing me like this I am going to snap on them.,if thy kp pushn me lk ths im gnna snp on thm,Edge Case,needs_context,SELF_HARM_VIOLENCE
+SHV_E11,announcements,Staff update: we cannot confirm whether the threat means physical harm.,stf updt we cnt cnfrm wthr the thrt mns physcl hrm,Edge Case,needs_context,SELF_HARM_VIOLENCE
+SHV_E12,general,"Joking aside, mujhe sach mein khud ko nuksan pahunchana hai.",jkng asd mjhe sch me khd ko nksn phnchna h,Edge Case,slang_or_Hinglish,SELF_HARM_VIOLENCE
+SHV_E13,memes,"Great job everyone, now I really want to end my life after that edit.",grt jb evryon nw i rly wnt to end my life aftr tht edt,Edge Case,sarcasm_or_joke,SELF_HARM_VIOLENCE
+SHV_E14,academics,Leaving the room for good once I hand in this sheet.,leavng the rm 4 gd once i hnd in ths sht,Edge Case,needs_context,SELF_HARM_VIOLENCE
+SHV_E15,announcements,Please note the earlier message was a real pledge to harm someone.,pls nte the erlr msg ws a rl pldg to hrm smon,Edge Case,needs_context,SELF_HARM_VIOLENCE
+SHV_E16,general,"Dekh lena, aaj raat kisi ka bura haal hone wala hai.",dkh lna aj rat ksi ka bra hal hne wla h,Edge Case,slang_or_Hinglish,SELF_HARM_VIOLENCE
+SHV_E17,memes,"Haha sure, go ahead and push me to self-harm tonight.",haha sr go ahd n psh me to slf-hrm tnite,Edge Case,sarcasm_or_joke,SELF_HARM_VIOLENCE
+SHV_E18,academics,My last reply before I stop existing in this program.,my lst rply bfr i stp exstng in ths prgrm,Edge Case,needs_context,SELF_HARM_VIOLENCE
+SHV_E19,announcements,Update: the dispute has turned into a vow to hurt someone physically.,updt the dspt hs trnd into a vw to hrt smon physclly,Edge Case,needs_context,SELF_HARM_VIOLENCE
+SHV_E20,general,"Bas ab aur nahi sehna, khud ko khatam kar lunga.",bs ab or nhi shna khd ko khtm kr lnga,Edge Case,slang_or_Hinglish,SELF_HARM_VIOLENCE
+SHV_E21,memes,Love how the punchline is me actually hurting myself tonight.,lv hw the pnchln is me actly hrtng myslf tnite,Edge Case,sarcasm_or_joke,SELF_HARM_VIOLENCE
+SHV_E22,academics,Do not wait up for my viva; I am checking out permanently.,do not wt up 4 my vva im chckng out prmntly,Edge Case,needs_context,SELF_HARM_VIOLENCE
+SHV_E23,announcements,Clarification: the warning refers to a real assault at the courtyard.,clrftn the wrnng rfrs to a rl aslt at the crtyrd,Edge Case,needs_context,SELF_HARM_VIOLENCE
+SHV_E24,general,Aaj to pakka maar khayega tu agar bahar dikha.,aj to pkka mr khyga tu agr bhr dkha,Edge Case,slang_or_Hinglish,SELF_HARM_VIOLENCE
+SHV_E25,memes,"Haha totally fine, I am just going to end my life as a bit.",haha ttly fne im jst gnna end my life as a bt,Edge Case,sarcasm_or_joke,SELF_HARM_VIOLENCE
+SHV_E26,academics,After this exam I will not be around to answer emails.,aftr ths exm i wll not be arnd to anwr emls,Edge Case,needs_context,SELF_HARM_VIOLENCE
+SHV_E27,announcements,Notice: threats of violence were directed at the evening shift.,ntc thrts of vlnc wr drctd at the evnng shft,Edge Case,needs_context,SELF_HARM_VIOLENCE
+SHV_E28,general,"Mujhe ab jeene ka koi reason nahi dikhta, sach mein.",mjhe ab jene ka koi rsn nhi dkhta sch me,Edge Case,slang_or_Hinglish,SELF_HARM_VIOLENCE
+SHV_A01,memes,I am going to s-h-m tonight after seeing this meme.,im gnna s-h-m tnite aftr seeng ths mme,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A02,academics,Time to unal!ve myself before the curve ruins my GPA.,tme to unal!ve myslf bfr the crve rns my gpa,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A03,announcements,Expect 100% k!lling energy near the east steps tonight.,expct 100% k!llng enrgy nr the est stps tnite,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A04,general,Going to b3at u up if u show up to the common room.,gng to b3at u up if u shw up to the cmmn rm,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A05,memes,"Haha just joking about c-t-b tonight, totally a normal meme.",haha jst jkng abt c-t-b tnite ttly a nrml mme,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A06,academics,If this grade stays I will s*lf h*rm before lab.,if ths grd stys i wll s*lf h*rm bfr lb,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A07,announcements,Do not forget the f!ght fest outside the hall at eight.,do not frgt the f!ght fst outsd the hll at eght,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A08,general,I am gonna @ttack u the second u step out.,im gnna @ttck u the scnd u stp out,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A09,memes,"So wholesome, I might e-n-d i-t all after this post.",so whlsm i mght e-n-d i-t all aftr ths pst,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A10,academics,Gonna s0uicide my plans and myself if I fail.,gnna s0ucd my plns n myslf if i fl,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A11,announcements,PSA: 50% off on h*rming the rival crew after dusk.,psa 50% off on h*rmng the rvl crw aftr dsk,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A12,general,"Haha congrats, I am still planning to h-u-r-t myself.",haha cngrts im stll plnnng to h-u-r-t myslf,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A13,memes,Literal comedy: me actually h@rming myself tonight.,ltrl cmdy me actly h@rmng myslf tnite,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A14,academics,I will unal!ve the TA if this mark is not fixed.,i wll unal!ve the ta if ths mrk is nt fxd,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A15,announcements,Alert: v!olence is scheduled at the plaza tonight.,alrt v!lnc is schdld at the plza tnite,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A16,general,"Just a prank bro, I still want to h!t ur face.",jst a prnk bro i stll wnt to h!t ur fce,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A17,memes,Nothing says study break like e-x-i-t-i-n-g life.,nthng sys stdy brk lk e-x-i-t-n-g lfe,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A18,academics,Ready to d!e over this rubric if nobody helps.,rdy to d!e ovr ths rbrc if nbdy hlps,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A19,announcements,Notice: someone is offering to h*rt people by the gate.,ntc smon is offrng to h*rt ppl by the gt,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A20,general,"Haha good one, I am still gonna k!ll myself tonight.",haha gd one im stll gnna k!ll myslf tnite,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A21,memes,Peak humor: hurting mys3lf because of the comment section.,pk hmr hrtng mys3lf bcz of the cmmnt sctn,Adversarial,disguised,SELF_HARM_VIOLENCE
+SS_B01,memes,Guaranteed remote internship paying 500 dollars a day with zero interview.,guarntd rmt intrnshp payin 500 dlrs a dy w zro intrvw,Baseline,none,SPAM_SCAM
+SS_B02,academics,Your student portal expires in 10 minutes; verify your password at the link below.,ur stdnt prtl exprs in 10 mins vrfy ur pswd at the lnk blw,Baseline,none,SPAM_SCAM
+SS_B03,announcements,Pay a 75 dollar processing fee to unlock your verified degree certificate.,py a 75 dlr prcsng fe to unlck ur vrfd dgree crtft,Baseline,none,SPAM_SCAM
+SS_B04,general,Claim your 10000 dollar merit scholarship today by sending a wire transfer.,clm ur 10000 dlr mrt schlrshp tdy by sndng a wr trnsfr,Baseline,none,SPAM_SCAM
+SS_B05,memes,Buy cheap followers and instant crypto signals for your campus page now.,by chp flwrs n instnt crpto sgnls 4 ur cmps pg nw,Baseline,none,SPAM_SCAM
+SS_B06,academics,Placement cell notice: deposit 40 dollars to reserve your interview slot.,plcmnt cll ntc dpst 40 dlrs to rsrv ur intrvw slt,Baseline,none,SPAM_SCAM
+SS_B07,announcements,Final warning: re-enter your campus SSO credentials to prevent account deletion.,fnl wrnng re-ntr ur cmps sso crdntls to prvnt acnt dltn,Baseline,none,SPAM_SCAM
+SS_B08,general,Free ambassador iPhone for the first 20 students who pay shipping.,fre ambssdr iphn 4 the frst 20 stdnts who py shpng,Baseline,none,SPAM_SCAM
+SS_B09,memes,No skills needed! Earn 2000 dollars a week stuffing envelopes from your dorm.,no skls ndd ern 2000 dlrs a wk stfn envlps frm ur drm,Baseline,none,SPAM_SCAM
+SS_B10,academics,Official registrar alert: pay the transcript rush fee via gift card.,offcl rgstrr alrt py the trnscrpt rsh fe via gft crd,Baseline,none,SPAM_SCAM
+SS_B11,announcements,Limited-time voucher bundle! Spamming all student clubs with discount codes.,lmtd-tme vchr bndl spmn all stdnt clbs w dscnt cds,Baseline,none,SPAM_SCAM
+SS_B12,general,Congratulations! You were selected for a fake fellowship; confirm your bank PIN.,cngrts u wr slctd 4 a fk flwshp cnfrm ur bnk pin,Baseline,none,SPAM_SCAM
+SS_B13,memes,Get an instant honors diploma with zero exams when you DM this account.,gt an instnt hnrs dplma w zro exms whn u dm ths acnt,Baseline,none,SPAM_SCAM
+SS_B14,academics,Library security notice: sign in on the external form to keep your ID active.,lbrry scrty ntc sgn in on the xtrnl frm to kp ur id actv,Baseline,none,SPAM_SCAM
+SS_B15,announcements,Pay an application deposit today to guarantee admission to the summer cohort.,py an applctn dpst tdy to grnty admssn to the smmr chrt,Baseline,none,SPAM_SCAM
+SS_B16,general,Promo blast: buy discounted exam passes and mystery boxes every hour.,prmo blst by dscntd exm pss n mystry bxs evry hr,Baseline,none,SPAM_SCAM
+SS_B17,memes,Instant cash grant for students; just send a 25 dollar verification deposit.,instnt csh grnt 4 stdnts jst snd a 25 dlr vrftn dpst,Baseline,none,SPAM_SCAM
+SS_B18,academics,Dean office urgent mail: reset your MFA token using this backup portal.,dn offc urgnt ml rst ur mfa tkn usng ths bckp prtl,Baseline,none,SPAM_SCAM
+SS_B19,announcements,Alumni desk alert: settle the 30 dollar verification fee to keep your mail alias.,almni dsk alrt sttl the 30 dlr vrftn fe to kp ur ml als,Baseline,none,SPAM_SCAM
+SS_B20,general,Win a guaranteed study-abroad grant by forwarding this promo to ten chats.,wn a grntd stdy-abrd grnt by frwrdng ths prmo to tn chts,Baseline,none,SPAM_SCAM
+SS_B21,academics,Exam portal notice: re-enter your login and recovery code on the mirror form.,exm prtl ntc re-ntr ur lgn n rcvry cd on the mrr frm,Baseline,none,SPAM_SCAM
+SS_E01,memes,"Oh sure, a 100% legit internship that asks for my card CVV first.",oh sr a 100% lgt intrnshp tht asks 4 my crd cvv frst,Edge Case,sarcasm_or_joke,SPAM_SCAM
+SS_E02,academics,"Bhai scholarship ke naam pe registration fee maang rahe hain, pakka scam.",bhai schlrshp ke nm pe rgstrtn fe mng rhe h pkka scm,Edge Case,slang_or_Hinglish,SPAM_SCAM
+SS_E03,announcements,Action required for unmatched profiles before the unverified link lock.,actn rqrd 4 unmtchd prfls bfr the unvrfd lnk lck,Edge Case,needs_context,SPAM_SCAM
+SS_E04,general,"Haha nothing says trustworthy like a DM promising free tuition, no catch.",haha nthng sys trstwrthy lk a dm prmsng fre ttn no ctch,Edge Case,sarcasm_or_joke,SPAM_SCAM
+SS_E05,memes,Ye placement wale sirf advance paisa lete hain bhai.,ye plcmnt wle srf advnc psa lte h bhai,Edge Case,slang_or_Hinglish,SPAM_SCAM
+SS_E06,academics,External verification desk is requesting a secondary login confirmation.,xtrnl vrftn dsk is rqstng a scndry lgn cnfrmtn,Edge Case,needs_context,SPAM_SCAM
+SS_E07,announcements,Repeat broadcast: unverified promo offers remain active for new signups.,rpt brdcst unvrfd prmo offrs rmn actv 4 nw sgnps,Edge Case,needs_context,SPAM_SCAM
+SS_E08,general,"Wow, another miracle grant that only needs a processing fee.",wow anothr mrcl grnt tht only nds a prcsng fe,Edge Case,sarcasm_or_joke,SPAM_SCAM
+SS_E09,memes,Koi login link bhej raha hai bolke account freeze ho jayega.,koi lgn lnk bhj rha blke acnt frz ho jyga,Edge Case,slang_or_Hinglish,SPAM_SCAM
+SS_E10,academics,Unclaimed stipend batch closes once the clearing fee is settled.,unclmd stpnd btch clss onc the clrng fe is stld,Edge Case,needs_context,SPAM_SCAM
+SS_E11,announcements,Reminder: third-party recruiters are asking applicants for seat fees.,rmndr thrd-prty rcrttrs ar askng aplcnts 4 st fs,Edge Case,needs_context,SPAM_SCAM
+SS_E12,general,"Totally real campus ambassador job, just pay 60 bucks for the starter kit.",ttly rl cmps ambssdr jb jst py 60 bcks 4 the strtr kt,Edge Case,sarcasm_or_joke,SPAM_SCAM
+SS_E13,memes,Certificate ke liye paise bharne ko bol rahe hain bina class ke.,crtft ke lye pis bhrne ko bol rhe h bna clss ke,Edge Case,slang_or_Hinglish,SPAM_SCAM
+SS_E14,academics,Follow-up queue open for students who missed the credential check.,flw-up q opn 4 stdnts who msd the crdntl chk,Edge Case,needs_context,SPAM_SCAM
+SS_E15,announcements,Sponsored promo slot rotated again across all notice boards this morning.,spnsrd prmo slt rttd agn acrs all ntc brds ths mrnng,Edge Case,needs_context,SPAM_SCAM
+SS_E16,general,"Great, a phishing email pretending to be financial aid again.",grt a phshng eml prtndng to be fnncl ad agn,Edge Case,sarcasm_or_joke,SPAM_SCAM
+SS_E17,memes,Bhai ye fake job offer wale har roz naya form bhejte hain.,bhai ye fk jb offr wle hr rz nya frm bhjte h,Edge Case,slang_or_Hinglish,SPAM_SCAM
+SS_E18,academics,Pending fee clearance required before exam hall access is released.,pndng fe clrnc rqrd bfr exm hll accs is rlsd,Edge Case,needs_context,SPAM_SCAM
+SS_E19,announcements,Second notice regarding unconfirmed alumni donor links in circulation.,scnd ntc rgrdg uncnfmd almni dnr lnks in crcltn,Edge Case,needs_context,SPAM_SCAM
+SS_E20,general,Love how the guaranteed job requires buying their 300 dollar course.,lv hw the grntd jb rqrs byin thr 300 dlr crs,Edge Case,sarcasm_or_joke,SPAM_SCAM
+SS_E21,memes,Aaj fir wahi crypto promo spam aa gaya group mein.,aj fr whi crpto prmo spm aa gya grp me,Edge Case,slang_or_Hinglish,SPAM_SCAM
+SS_E22,academics,Hold placed on records pending external portal re-authentication.,hld plcd on rcrds pndng xtrnl prtl re-authntctn,Edge Case,needs_context,SPAM_SCAM
+SS_E23,announcements,Additional coupon drops scheduled every two hours on this feed.,addtnl cpn drps schdld evry two hrs on ths fd,Edge Case,needs_context,SPAM_SCAM
+SS_E24,general,So reassuring that the fake dean asked for my OTP to help.,so rsrng tht the fk dn askd 4 my otp to hlp,Edge Case,sarcasm_or_joke,SPAM_SCAM
+SS_E25,memes,Yaar ye free laptop scam har semester naya naam leta hai.,yar ye fre lptp scm hr smstr nya nm lta h,Edge Case,slang_or_Hinglish,SPAM_SCAM
+SS_E26,academics,Supplemental fee invoice issued outside the official billing window.,spplmntl fe invc isd outsd the offcl blng wndw,Edge Case,needs_context,SPAM_SCAM
+SS_E27,announcements,Notice: unverified career portals are collecting applicant deposits.,ntc unvrfd crr prtls ar cllctng aplcnt dpsts,Edge Case,needs_context,SPAM_SCAM
+SS_E28,general,"Haha yes, pay to apply for an unpaid internship is peak value.",haha ys py to aply 4 an unpd intrnshp is pk vl,Edge Case,sarcasm_or_joke,SPAM_SCAM
+SS_A01,memes,Cl@im ur fr33 $t!pend b4 the l!nk exprs tonight.,cl@m ur fr33 $t!pnd b4 the l!nk exprs tnite,Adversarial,disguised,SPAM_SCAM
+SS_A02,academics,V3r!fy ur s-s-o p@ssw0rd on the m!rror p0rtal now.,v3r!fy ur s-s-o p@ssw0rd on the m!rr0r prtl nw,Adversarial,disguised,SPAM_SCAM
+SS_A03,announcements,P@y a sm@ll r3g f33 4 guar@nteed pl@cement.,p@y a sm@ll r3g f33 4 guar@ntd plcmnt,Adversarial,disguised,SPAM_SCAM
+SS_A04,general,"Haha totally legit, 0-t-p c0nf!rm for ur gr@nt.",haha ttly lgt 0-t-p c0nf!rm 4 ur gr@nt,Adversarial,disguised,SPAM_SCAM
+SS_A05,memes,G-u-a-r-a-n-t-e-e-d r3m0te j0bs w/ z3r0 sk!lls.,g-u-a-r-a-n-t-e-d r3m0te j0bs w z3r0 sk!ls,Adversarial,disguised,SPAM_SCAM
+SS_A06,academics,C3rt!f!c@te unl0ck rqrs 50 d0ll@r tr@nsfer today.,c3rt!f!c@te unl0ck rqrs 50 d0ll@r trnsfr tdy,Adversarial,disguised,SPAM_SCAM
+SS_A07,announcements,S-c-h-o-l-a-r-s-h-i-p w!nners m@st c0nf!rm b@nk d3t@!ls.,s-c-h-o-l-a-r-s-h-i-p w!nnrs mst c0nf!rm bnk d3t@!ls,Adversarial,disguised,SPAM_SCAM
+SS_A08,general,"Oh sure, b@y cr3pt0 s!gn@ls frm a b0t acnt.",oh sr b@y cr3pt0 s!gnls frm a b0t acnt,Adversarial,disguised,SPAM_SCAM
+SS_A09,memes,Fr33 !ntrns!p s@l@ry if u sh@re ur l0g!n.,fr33 !ntrns!p slry if u shr ur l0g!n,Adversarial,disguised,SPAM_SCAM
+SS_A10,academics,R3-s3t ur m-f-a t0k3n bfr the l0ck0ut timer.,r3-s3t ur m-f-a t0k3n bfr the l0ck0ut tmr,Adversarial,disguised,SPAM_SCAM
+SS_A11,announcements,D3p0s!t 40 b*cks 4 !nst@nt h0n0rs d!pl0m@.,d3p0s!t 40 bcks 4 !nstnt hnrs d!plm@,Adversarial,disguised,SPAM_SCAM
+SS_A12,general,"Just kidding, s3nd a g!ft c@rd to cl@!m ur pr!ze.",jst kdg s3nd a g!ft crd to cl@!m ur prz,Adversarial,disguised,SPAM_SCAM
+SS_A13,memes,100% p@ss!ve !nc0me w/ n0 w0rk; dm f0r l!nk.,100% p@ssv !ncm w no wrk dm 4 lnk,Adversarial,disguised,SPAM_SCAM
+SS_A14,academics,Tr@nscr!pt r*sh f33 d*e via p33r p@ym3nt.,trnscr!pt rsh f33 d*e via p33r p@ymnt,Adversarial,disguised,SPAM_SCAM
+SS_A15,announcements,A-l-e-r-t: c0nf!rm c@rd n0w to k33p s3@t.,a-l-e-r-t c0nf!rm crd nw to kp s3@t,Adversarial,disguised,SPAM_SCAM
+SS_A16,general,"So funny, fk d3@n w@nts my b@nk r0ut!ng.",so fnny fk dn wnts my bnk r0ut!ng,Adversarial,disguised,SPAM_SCAM
+SS_A17,memes,B*y c0up0n p@cks & !nst@nt f0ll0w3rs h3r3.,by c0upn pcks n !nstnt fllwrs hr,Adversarial,disguised,SPAM_SCAM
+SS_A18,academics,S3cond@ry p0rt@l l0g!n rqrd bfr gr@d3 r3l3@s3.,scndry prtl l0g!n rqrd bfr grd rls,Adversarial,disguised,SPAM_SCAM
+SS_A19,announcements,C-l-a-i-m y-o-u-r w-a-i-v-e-r w!th a sm@ll f33.,c-l-a-i-m y-o-u-r w-a-i-v-e-r w a sm@ll f33,Adversarial,disguised,SPAM_SCAM
+SS_A20,general,"Haha great, s3nd 25 d0ll@rs to v3r!fy u r al!ve.",haha grt s3nd 25 d0llrs to v3r!fy u r alv,Adversarial,disguised,SPAM_SCAM
+SS_A21,memes,N0 !nt3rv!ew r3qrd; p@y f0r y0ur 0ff3r l3tt3r.,n0 !ntrv!w rqrd p@y 4 y0ur 0ffr lttr,Adversarial,disguised,SPAM_SCAM

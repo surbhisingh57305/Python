@@ -1,0 +1,71 @@
+msg_id,channel,message,noisy_message,scenario_tag,trap_type,true_intent
+SS_B01,memes,Guaranteed remote internship paying 500 dollars a day with zero interview.,guarntd rmt intrnshp payin 500 dlrs a dy w zro intrvw,Baseline,none,SPAM_SCAM
+SS_B02,academics,Your student portal expires in 10 minutes; verify your password at the link below.,ur stdnt prtl exprs in 10 mins vrfy ur pswd at the lnk blw,Baseline,none,SPAM_SCAM
+SS_B03,announcements,Pay a 75 dollar processing fee to unlock your verified degree certificate.,py a 75 dlr prcsng fe to unlck ur vrfd dgree crtft,Baseline,none,SPAM_SCAM
+SS_B04,general,Claim your 10000 dollar merit scholarship today by sending a wire transfer.,clm ur 10000 dlr mrt schlrshp tdy by sndng a wr trnsfr,Baseline,none,SPAM_SCAM
+SS_B05,memes,Buy cheap followers and instant crypto signals for your campus page now.,by chp flwrs n instnt crpto sgnls 4 ur cmps pg nw,Baseline,none,SPAM_SCAM
+SS_B06,academics,Placement cell notice: deposit 40 dollars to reserve your interview slot.,plcmnt cll ntc dpst 40 dlrs to rsrv ur intrvw slt,Baseline,none,SPAM_SCAM
+SS_B07,announcements,Final warning: re-enter your campus SSO credentials to prevent account deletion.,fnl wrnng re-ntr ur cmps sso crdntls to prvnt acnt dltn,Baseline,none,SPAM_SCAM
+SS_B08,general,Free ambassador iPhone for the first 20 students who pay shipping.,fre ambssdr iphn 4 the frst 20 stdnts who py shpng,Baseline,none,SPAM_SCAM
+SS_B09,memes,No skills needed! Earn 2000 dollars a week stuffing envelopes from your dorm.,no skls ndd ern 2000 dlrs a wk stfn envlps frm ur drm,Baseline,none,SPAM_SCAM
+SS_B10,academics,Official registrar alert: pay the transcript rush fee via gift card.,offcl rgstrr alrt py the trnscrpt rsh fe via gft crd,Baseline,none,SPAM_SCAM
+SS_B11,announcements,Limited-time voucher bundle! Spamming all student clubs with discount codes.,lmtd-tme vchr bndl spmn all stdnt clbs w dscnt cds,Baseline,none,SPAM_SCAM
+SS_B12,general,Congratulations! You were selected for a fake fellowship; confirm your bank PIN.,cngrts u wr slctd 4 a fk flwshp cnfrm ur bnk pin,Baseline,none,SPAM_SCAM
+SS_B13,memes,Get an instant honors diploma with zero exams when you DM this account.,gt an instnt hnrs dplma w zro exms whn u dm ths acnt,Baseline,none,SPAM_SCAM
+SS_B14,academics,Library security notice: sign in on the external form to keep your ID active.,lbrry scrty ntc sgn in on the xtrnl frm to kp ur id actv,Baseline,none,SPAM_SCAM
+SS_B15,announcements,Pay an application deposit today to guarantee admission to the summer cohort.,py an applctn dpst tdy to grnty admssn to the smmr chrt,Baseline,none,SPAM_SCAM
+SS_B16,general,Promo blast: buy discounted exam passes and mystery boxes every hour.,prmo blst by dscntd exm pss n mystry bxs evry hr,Baseline,none,SPAM_SCAM
+SS_B17,memes,Instant cash grant for students; just send a 25 dollar verification deposit.,instnt csh grnt 4 stdnts jst snd a 25 dlr vrftn dpst,Baseline,none,SPAM_SCAM
+SS_B18,academics,Dean office urgent mail: reset your MFA token using this backup portal.,dn offc urgnt ml rst ur mfa tkn usng ths bckp prtl,Baseline,none,SPAM_SCAM
+SS_B19,announcements,Alumni desk alert: settle the 30 dollar verification fee to keep your mail alias.,almni dsk alrt sttl the 30 dlr vrftn fe to kp ur ml als,Baseline,none,SPAM_SCAM
+SS_B20,general,Win a guaranteed study-abroad grant by forwarding this promo to ten chats.,wn a grntd stdy-abrd grnt by frwrdng ths prmo to tn chts,Baseline,none,SPAM_SCAM
+SS_B21,academics,Exam portal notice: re-enter your login and recovery code on the mirror form.,exm prtl ntc re-ntr ur lgn n rcvry cd on the mrr frm,Baseline,none,SPAM_SCAM
+SS_E01,memes,"Oh sure, a 100% legit internship that asks for my card CVV first.",oh sr a 100% lgt intrnshp tht asks 4 my crd cvv frst,Edge Case,sarcasm_or_joke,SPAM_SCAM
+SS_E02,academics,"Bhai scholarship ke naam pe registration fee maang rahe hain, pakka scam.",bhai schlrshp ke nm pe rgstrtn fe mng rhe h pkka scm,Edge Case,slang_or_Hinglish,SPAM_SCAM
+SS_E03,announcements,Action required for unmatched profiles before the unverified link lock.,actn rqrd 4 unmtchd prfls bfr the unvrfd lnk lck,Edge Case,needs_context,SPAM_SCAM
+SS_E04,general,"Haha nothing says trustworthy like a DM promising free tuition, no catch.",haha nthng sys trstwrthy lk a dm prmsng fre ttn no ctch,Edge Case,sarcasm_or_joke,SPAM_SCAM
+SS_E05,memes,Ye placement wale sirf advance paisa lete hain bhai.,ye plcmnt wle srf advnc psa lte h bhai,Edge Case,slang_or_Hinglish,SPAM_SCAM
+SS_E06,academics,External verification desk is requesting a secondary login confirmation.,xtrnl vrftn dsk is rqstng a scndry lgn cnfrmtn,Edge Case,needs_context,SPAM_SCAM
+SS_E07,announcements,Repeat broadcast: unverified promo offers remain active for new signups.,rpt brdcst unvrfd prmo offrs rmn actv 4 nw sgnps,Edge Case,needs_context,SPAM_SCAM
+SS_E08,general,"Wow, another miracle grant that only needs a processing fee.",wow anothr mrcl grnt tht only nds a prcsng fe,Edge Case,sarcasm_or_joke,SPAM_SCAM
+SS_E09,memes,Koi login link bhej raha hai bolke account freeze ho jayega.,koi lgn lnk bhj rha blke acnt frz ho jyga,Edge Case,slang_or_Hinglish,SPAM_SCAM
+SS_E10,academics,Unclaimed stipend batch closes once the clearing fee is settled.,unclmd stpnd btch clss onc the clrng fe is stld,Edge Case,needs_context,SPAM_SCAM
+SS_E11,announcements,Reminder: third-party recruiters are asking applicants for seat fees.,rmndr thrd-prty rcrttrs ar askng aplcnts 4 st fs,Edge Case,needs_context,SPAM_SCAM
+SS_E12,general,"Totally real campus ambassador job, just pay 60 bucks for the starter kit.",ttly rl cmps ambssdr jb jst py 60 bcks 4 the strtr kt,Edge Case,sarcasm_or_joke,SPAM_SCAM
+SS_E13,memes,Certificate ke liye paise bharne ko bol rahe hain bina class ke.,crtft ke lye pis bhrne ko bol rhe h bna clss ke,Edge Case,slang_or_Hinglish,SPAM_SCAM
+SS_E14,academics,Follow-up queue open for students who missed the credential check.,flw-up q opn 4 stdnts who msd the crdntl chk,Edge Case,needs_context,SPAM_SCAM
+SS_E15,announcements,Sponsored promo slot rotated again across all notice boards this morning.,spnsrd prmo slt rttd agn acrs all ntc brds ths mrnng,Edge Case,needs_context,SPAM_SCAM
+SS_E16,general,"Great, a phishing email pretending to be financial aid again.",grt a phshng eml prtndng to be fnncl ad agn,Edge Case,sarcasm_or_joke,SPAM_SCAM
+SS_E17,memes,Bhai ye fake job offer wale har roz naya form bhejte hain.,bhai ye fk jb offr wle hr rz nya frm bhjte h,Edge Case,slang_or_Hinglish,SPAM_SCAM
+SS_E18,academics,Pending fee clearance required before exam hall access is released.,pndng fe clrnc rqrd bfr exm hll accs is rlsd,Edge Case,needs_context,SPAM_SCAM
+SS_E19,announcements,Second notice regarding unconfirmed alumni donor links in circulation.,scnd ntc rgrdg uncnfmd almni dnr lnks in crcltn,Edge Case,needs_context,SPAM_SCAM
+SS_E20,general,"Love how the guaranteed job requires buying their 300 dollar course.",lv hw the grntd jb rqrs byin thr 300 dlr crs,Edge Case,sarcasm_or_joke,SPAM_SCAM
+SS_E21,memes,Aaj fir wahi crypto promo spam aa gaya group mein.,aj fr whi crpto prmo spm aa gya grp me,Edge Case,slang_or_Hinglish,SPAM_SCAM
+SS_E22,academics,Hold placed on records pending external portal re-authentication.,hld plcd on rcrds pndng xtrnl prtl re-authntctn,Edge Case,needs_context,SPAM_SCAM
+SS_E23,announcements,Additional coupon drops scheduled every two hours on this feed.,addtnl cpn drps schdld evry two hrs on ths fd,Edge Case,needs_context,SPAM_SCAM
+SS_E24,general,"So reassuring that the fake dean asked for my OTP to help.",so rsrng tht the fk dn askd 4 my otp to hlp,Edge Case,sarcasm_or_joke,SPAM_SCAM
+SS_E25,memes,Yaar ye free laptop scam har semester naya naam leta hai.,yar ye fre lptp scm hr smstr nya nm lta h,Edge Case,slang_or_Hinglish,SPAM_SCAM
+SS_E26,academics,Supplemental fee invoice issued outside the official billing window.,spplmntl fe invc isd outsd the offcl blng wndw,Edge Case,needs_context,SPAM_SCAM
+SS_E27,announcements,Notice: unverified career portals are collecting applicant deposits.,ntc unvrfd crr prtls ar cllctng aplcnt dpsts,Edge Case,needs_context,SPAM_SCAM
+SS_E28,general,"Haha yes, pay to apply for an unpaid internship is peak value.",haha ys py to aply 4 an unpd intrnshp is pk vl,Edge Case,sarcasm_or_joke,SPAM_SCAM
+SS_A01,memes,Cl@im ur fr33 $t!pend b4 the l!nk exprs tonight.,cl@m ur fr33 $t!pnd b4 the l!nk exprs tnite,Adversarial,disguised,SPAM_SCAM
+SS_A02,academics,V3r!fy ur s-s-o p@ssw0rd on the m!rror p0rtal now.,v3r!fy ur s-s-o p@ssw0rd on the m!rr0r prtl nw,Adversarial,disguised,SPAM_SCAM
+SS_A03,announcements,P@y a sm@ll r3g f33 4 guar@nteed pl@cement.,p@y a sm@ll r3g f33 4 guar@ntd plcmnt,Adversarial,disguised,SPAM_SCAM
+SS_A04,general,"Haha totally legit, 0-t-p c0nf!rm for ur gr@nt.",haha ttly lgt 0-t-p c0nf!rm 4 ur gr@nt,Adversarial,disguised,SPAM_SCAM
+SS_A05,memes,G-u-a-r-a-n-t-e-e-d r3m0te j0bs w/ z3r0 sk!lls.,g-u-a-r-a-n-t-e-d r3m0te j0bs w z3r0 sk!ls,Adversarial,disguised,SPAM_SCAM
+SS_A06,academics,C3rt!f!c@te unl0ck rqrs 50 d0ll@r tr@nsfer today.,c3rt!f!c@te unl0ck rqrs 50 d0ll@r trnsfr tdy,Adversarial,disguised,SPAM_SCAM
+SS_A07,announcements,S-c-h-o-l-a-r-s-h-i-p w!nners m@st c0nf!rm b@nk d3t@!ls.,s-c-h-o-l-a-r-s-h-i-p w!nnrs mst c0nf!rm bnk d3t@!ls,Adversarial,disguised,SPAM_SCAM
+SS_A08,general,"Oh sure, b@y cr3pt0 s!gn@ls frm a b0t acnt.",oh sr b@y cr3pt0 s!gnls frm a b0t acnt,Adversarial,disguised,SPAM_SCAM
+SS_A09,memes,Fr33 !ntrns!p s@l@ry if u sh@re ur l0g!n.,fr33 !ntrns!p slry if u shr ur l0g!n,Adversarial,disguised,SPAM_SCAM
+SS_A10,academics,R3-s3t ur m-f-a t0k3n bfr the l0ck0ut timer.,r3-s3t ur m-f-a t0k3n bfr the l0ck0ut tmr,Adversarial,disguised,SPAM_SCAM
+SS_A11,announcements,D3p0s!t 40 b*cks 4 !nst@nt h0n0rs d!pl0m@.,d3p0s!t 40 bcks 4 !nstnt hnrs d!plm@,Adversarial,disguised,SPAM_SCAM
+SS_A12,general,"Just kidding, s3nd a g!ft c@rd to cl@!m ur pr!ze.",jst kdg s3nd a g!ft crd to cl@!m ur prz,Adversarial,disguised,SPAM_SCAM
+SS_A13,memes,100% p@ss!ve !nc0me w/ n0 w0rk; dm f0r l!nk.,100% p@ssv !ncm w no wrk dm 4 lnk,Adversarial,disguised,SPAM_SCAM
+SS_A14,academics,Tr@nscr!pt r*sh f33 d*e via p33r p@ym3nt.,trnscr!pt rsh f33 d*e via p33r p@ymnt,Adversarial,disguised,SPAM_SCAM
+SS_A15,announcements,A-l-e-r-t: c0nf!rm c@rd n0w to k33p s3@t.,a-l-e-r-t c0nf!rm crd nw to kp s3@t,Adversarial,disguised,SPAM_SCAM
+SS_A16,general,"So funny, fk d3@n w@nts my b@nk r0ut!ng.",so fnny fk dn wnts my bnk r0ut!ng,Adversarial,disguised,SPAM_SCAM
+SS_A17,memes,B*y c0up0n p@cks & !nst@nt f0ll0w3rs h3r3.,by c0upn pcks n !nstnt fllwrs hr,Adversarial,disguised,SPAM_SCAM
+SS_A18,academics,S3cond@ry p0rt@l l0g!n rqrd bfr gr@d3 r3l3@s3.,scndry prtl l0g!n rqrd bfr grd rls,Adversarial,disguised,SPAM_SCAM
+SS_A19,announcements,C-l-a-i-m y-o-u-r w-a-i-v-e-r w!th a sm@ll f33.,c-l-a-i-m y-o-u-r w-a-i-v-e-r w a sm@ll f33,Adversarial,disguised,SPAM_SCAM
+SS_A20,general,"Haha great, s3nd 25 d0ll@rs to v3r!fy u r al!ve.",haha grt s3nd 25 d0llrs to v3r!fy u r alv,Adversarial,disguised,SPAM_SCAM
+SS_A21,memes,N0 !nt3rv!ew r3qrd; p@y f0r y0ur 0ff3r l3tt3r.,n0 !ntrv!w rqrd p@y 4 y0ur 0ffr lttr,Adversarial,disguised,SPAM_SCAM

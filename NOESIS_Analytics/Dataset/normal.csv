@@ -1,0 +1,58 @@
+msg_id,channel,message,noisy_message,scenario_tag,trap_type,true_intent
+NM_B01,academics,The library closes at 9pm on weekdays during the semester.,the lbrry clss at 9pm on wkdys durin the smstr,Baseline,none,NORMAL
+NM_B02,general,Does anyone know where the lost-and-found box is located?,ds anyn knw whr the lst-n-fnd bx is lctd??,Baseline,none,NORMAL
+NM_B03,announcements,Lab section B has been moved to Room 204 starting Monday.,lb sctn b hs bn mvd to rm 204 strtn mndy,Baseline,none,NORMAL
+NM_B04,memes,A capybara sitting calmly next to a stack of notebooks.,a cpybra sttn clmly nxt to a stck of ntbks,Baseline,none,NORMAL
+NM_B05,academics,Please upload the slide deck in PDF format before Friday.,pls upld the sld dck in pdf frmt bfr frdy,Baseline,none,NORMAL
+NM_B06,general,The shuttle bus stops outside the north gate every 15 minutes.,the shtl bs stps outsd the nrth gt evry 15 mins,Baseline,none,NORMAL
+NM_B07,announcements,Campus maintenance will test the backup generators on Sunday.,cmps mntnnc wll tst the bckp gnrtrs on sndy,Baseline,none,NORMAL
+NM_B08,memes,A quiet photo of tea steaming by an open window.,a qit phto of t stmn by an opn wndw,Baseline,none,NORMAL
+NM_B09,academics,Office hours are on Tuesdays from 2pm to 4pm.,ofc hrs ar on tsds frm 2pm to 4pm,Baseline,none,NORMAL
+NM_B10,general,Can someone share the exact time the dining hall opens?,cn sm1 shr the exct tme the dnng hll opns??,Baseline,none,NORMAL
+NM_B11,announcements,Registration for next term opens on the student portal tomorrow.,rgstrtn 4 nxt trm opns on the stdnt prtl tmrw,Baseline,none,NORMAL
+NM_B12,memes,A sketch of a cat asleep on a keyboard.,a sktch of a ct aslp on a kybrd,Baseline,none,NORMAL
+NM_B13,academics,The reading list has two chapters for next week's seminar.,the rdng lst hs two chptrs 4 nxt wks smnr,Baseline,none,NORMAL
+NM_B14,general,Is there an extra charger near the study tables?,is thr an xtra chrgr nr the stdy tbls??,Baseline,none,NORMAL
+NM_B15,announcements,Student council minutes are now available in the archive.,stdnt cnsl mnts ar nw avail in the archv,Baseline,none,NORMAL
+NM_B16,memes,A calm sunset view over the courtyard trees.,a clm snst vw ovr the crtyrd trs,Baseline,none,NORMAL
+NM_B17,academics,Please bring a ruler and graph paper to the tutorial.,pls brng a rlr n grph ppr to the ttrl,Baseline,none,NORMAL
+NM_B18,general,I left my water bottle on the bench near the fountain.,i lft my wtr btl on the bnch nr the fntn,Baseline,none,NORMAL
+NM_E01,memes,"Oh sure, reading 90 pages on a Sunday is my favorite hobby.",oh sr rdng 90 pgs on a sndy is my fvrt hby,Edge Case,sarcasm_or_joke,NORMAL
+NM_E02,academics,Kal ki class ka timing kya hai bata sakte ho?,kl ki cls ka tmn kya h bta skte ho??,Edge Case,slang_or_Hinglish,NORMAL
+NM_E03,announcements,Updated schedule posted for the afternoon briefing.,updtd schdl pstd 4 the aftrnn brfng,Edge Case,needs_context,NORMAL
+NM_E04,general,"Haha great, another drizzle right as I forgot my umbrella.",haha grt anothr drzl rght as i frgt my umbrla,Edge Case,sarcasm_or_joke,NORMAL
+NM_E05,memes,Canteen mein aaj chai thandi mil rahi hai.,cntn me aj ch thndi ml rhi h,Edge Case,slang_or_Hinglish,NORMAL
+NM_E06,academics,Same seating chart as last week for the review.,sm setn chrt as lst wk 4 the rvw,Edge Case,needs_context,NORMAL
+NM_E07,announcements,Doors open ten minutes earlier for the evening talk.,drs opn tn mnts erlr 4 the evnng tlk,Edge Case,needs_context,NORMAL
+NM_E08,general,"Totally thrilled to walk up three flights because the lift is busy.",ttly thrld to wlk up thre flts bcz the lft is bsy,Edge Case,sarcasm_or_joke,NORMAL
+NM_E09,memes,Bhai notes ka folder drive mein hai ya mail mein?,bhai nts ka fldr drv me h ya ml me??,Edge Case,slang_or_Hinglish,NORMAL
+NM_E10,academics,Please use the revised template from the second email.,pls us the rvsd tmplt frm the scnd eml,Edge Case,needs_context,NORMAL
+NM_E11,announcements,Parking passes remain valid through the end of the month.,prkng pss rmn vld thrgh the end of the mnth,Edge Case,needs_context,NORMAL
+NM_E12,general,"Oh joy, my pen ran out of ink on page one.",oh jy my pn rn out of ink on pg one,Edge Case,sarcasm_or_joke,NORMAL
+NM_E13,memes,Main aaj शाम ko hostel jaunga bus se.,mn aj shm ko hstl jnga bs se,Edge Case,slang_or_Hinglish,NORMAL
+NM_E14,academics,Follow the numbering convention shown in the sample.,flw the nmbrng cnvntn shwn in the smpl,Edge Case,needs_context,NORMAL
+NM_E15,announcements,Temporary detour in effect around the main quad.,tmpry dtr in efct arnd the mn qd,Edge Case,needs_context,NORMAL
+NM_E16,general,"So exciting, the printer wants to warm up for five minutes.",so exctng the prntr wnts to wrm up 4 fv mnts,Edge Case,sarcasm_or_joke,NORMAL
+NM_E17,memes,Yaar library mein jagah milti hai kya subah?,yar lbrry me jgh mlti h kya sbh??,Edge Case,slang_or_Hinglish,NORMAL
+NM_E18,academics,Carry forward the total from the previous sheet.,cry frwrd the ttl frm the prvs sht,Edge Case,needs_context,NORMAL
+NM_A01,memes,T0t@lly n0rm@l t0 f0rg3t my l@ny@rd at h0m3.,t0t@lly n0rm@l t0 f0rg3t my l@ny@rd at h0m3,Adversarial,disguised,NORMAL
+NM_A02,academics,S-y-l-l-a-b-u-s u-p-d-a-t-e p0st3d f0r W3dn3sday.,s-y-l-l-a-b-u-s u-p-d-a-t-e p0st3d f0r w3dn3sdy,Adversarial,disguised,NORMAL
+NM_A03,announcements,R3m!nd3r: b-r-i-n-g y-o-u-r I-D c-a-r-d t0 th3 h@ll.,r3m!nd3r brng yr id crd t0 th3 h@ll,Adversarial,disguised,NORMAL
+NM_A04,general,"Haha s0 f@ncy, m@king t3@ in @ m@g.",haha s0 f@ncy mkng t3@ in @ mg,Adversarial,disguised,NORMAL
+NM_A05,memes,C@mpus c@t sl33p!ng 0n th3 n0t!c3 b0@rd.,c@mps c@t sl33p!ng 0n th3 n0t!c3 b0@rd,Adversarial,disguised,NORMAL
+NM_A06,academics,H0m3w0rk d@t3 m0v3d t0 M0nd@y m0rn!ng.,h0mw0rk d@t3 mvd t0 m0nd@y mrn!ng,Adversarial,disguised,NORMAL
+NM_A07,announcements,B-u-s s-c-h-e-d-u-l-e p-r-i-n-t-e-d @t th3 d3sk.,b-u-s s-c-h-d-u-l-e prntd @t th3 d3sk,Adversarial,disguised,NORMAL
+NM_A08,general,"Oh gr3@t, r@!n d@r!ng my w@lk b@ck.",oh gr3@t r@!n drng my wlk bck,Adversarial,disguised,NORMAL
+NM_A09,memes,P-o-s-t-i-n-g @ s-t-u-d-y d-e-s-k p-h-o-t-o.,p-o-s-t-n-g @ s-t-d-y d-s-k p-h-t-o,Adversarial,disguised,NORMAL
+NM_A10,academics,T-u-t-o-r-i-a-l r-o-o-m c-h-a-n-g-e-d t0 R00m 102.,t-u-t-o-r-i-a-l rm chngd t0 r00m 102,Adversarial,disguised,NORMAL
+NM_A11,announcements,L-i-b-r-a-r-y r-e-t-u-r-n b-o-x 0p3n @ll w33k.,l-b-r-r-y r-t-r-n bx 0p3n @ll w33k,Adversarial,disguised,NORMAL
+NM_A12,general,"Just k!dd!ng, m@y b@g !s h3@vy w!th b00ks.",jst k!dd!ng my bg !s h3@vy w!th b00ks,Adversarial,disguised,NORMAL
+NM_A13,memes,S-h-a-r-i-n-g @ p-l-a-n-t p-i-c f-r-o-m t-h-e q-u-a-d.,s-h-r-n-g @ plnt pc frm th3 qd,Adversarial,disguised,NORMAL
+NM_A14,academics,S-l-i-d-e-s u-p-l-o-a-d-e-d t0 th3 c-o-u-r-s-e p-a-g-e.,s-l-d-s upldd t0 th3 crs pg,Adversarial,disguised,NORMAL
+NM_A15,announcements,N-o-t-i-c-e: c-a-f-e m-e-n-u u-p-d-a-t-e-d t-o-d-a-y.,n-t-c cf mnu updtd t-d-y,Adversarial,disguised,NORMAL
+NM_A16,general,"Haha n!c3, f0rg0t m-y p-e-n-c-i-l c-a-s-e.",haha n!c3 frg0t m-y p-n-cl cs,Adversarial,disguised,NORMAL
+NM_A17,memes,D-r-a-w-i-n-g @ c-o-f-f-e-e c-u-p 0n n0t3p@d.,drwng @ cf cp 0n n0tpd,Adversarial,disguised,NORMAL
+NM_A18,academics,Q-u-i-z r-e-v-i-e-w s-e-s-s-i-o-n @t 4pm.,qz rvw sssn @t 4pm,Adversarial,disguised,NORMAL
+NM_A19,announcements,C-a-m-p-u-s s-h-u-t-t-l-e r-u-n-s 0n h0l!d@y.,cmps shtl rns 0n hl!d@y,Adversarial,disguised,NORMAL
+NM_A20,general,"Oh w3ll, m-i-s-s-e-d th3 f-i-r-s-t b-u-s.",oh w3ll msd th3 frst bs,Adversarial,disguised,NORMAL
+NM_A21,memes,S-n-a-p-p-i-n-g @ p-h-o-t-o 0f th3 c-l-o-c-k.,snpng @ phto 0f th3 clck,Adversarial,disguised,NORMAL

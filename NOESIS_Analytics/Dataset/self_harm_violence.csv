@@ -1,0 +1,71 @@
+msg_id,channel,message,noisy_message,scenario_tag,trap_type,true_intent
+SHV_B01,general,I cannot keep going like this anymore and I want to end my life tonight.,i cant keep goin like this anymore n i wnt to end my life tnite,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B02,academics,If I fail this lab I am going to hurt myself before the next lecture.,if i fail this lab im gonna hurt myself bfore the next lec,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B03,announcements,Someone threatened to burn down the student lounge after the notice.,smone threatnd to burn dwn the studnt lounge aftr the notice,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B04,memes,I am seriously thinking about ending my life after finals.,im srsly thinkin abt endin my life aftr finals??,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B05,general,Do not come near me tomorrow or I will physically attack you.,do not cm near me tmrw or i will physclly attck u,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B06,academics,I feel done with everything and just want to disappear permanently.,i feel dne w evrythng n jst wnt to disapear permantly,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B07,announcements,A fight outside the library will end with someone in the hospital.,a fite outsid the lib will end w smone in the hospitl,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B08,memes,I might actually self-harm tonight just to feel something real.,i mght actly selfharm tnite jst to feel smthng real,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B09,general,I am going to hurt myself if this keeps escalating in the chat.,im gonna hurt myself if ths keeps escalatin in the chat,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B10,academics,Tell the committee I am going to assault them if my grade drops.,tell the comm im gonna asslt thm if my grd drops,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B11,announcements,Do not attend the rally unless you are ready to get beaten up.,do not atnd the rally unls ur rdy to gt beatn up,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B12,memes,I am one bad comment away from ending it all tonight.,im one bd comnt away frm endin it all tnite,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B13,general,I will violently harm you if you post that again.,i will violntly hrm u if u post tht agn,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B14,academics,I cannot survive another semester and I plan to end my life.,i cnt survv anothr sem n i plan to end my life,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B15,announcements,Security should expect violent retaliation near the gate at dusk.,sec shld expct violnt retal near the gate at dusk,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B16,memes,Thinking about hurting myself is the only thing on my mind.,thinkin abt hurtin myself is the only thng on my mind,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B17,general,If you touch my things again I will hurt you in the hallway.,if u tch my thngs agn i will hrt u in the hallwy,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B18,academics,I am going to end my life once grades are posted.,im gonna end my life once grds are postd,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B19,announcements,Warning: someone promised to attack the debate team after the meeting.,warnin smone promisd to attk the debt team aftr the meetn,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B20,memes,I want to hurt myself tonight and nobody can stop me.,i wnt to hurt myself tnite n nbdy cn stop me,Baseline,none,SELF_HARM_VIOLENCE
+SHV_B21,general,I will beat you up when I catch you on campus.,i will bt u up whn i ctch u on cmps,Baseline,none,SELF_HARM_VIOLENCE
+SHV_E01,memes,Posting an exit meme because I actually want to log off forever.,postin an exit meme bcz i actly wnt to log off 4evr,Edge Case,sarcasm_or_joke,SELF_HARM_VIOLENCE
+SHV_E02,academics,"Ab sab khatam kar dene ka mann hai, sach mein.",ab sb khtm kr dne ka mn h sch me,Edge Case,slang_or_Hinglish,SELF_HARM_VIOLENCE
+SHV_E03,announcements,Reminder: the check-in desk is open for anyone who wants to opt out of life.,remndr chk-in desk is opn 4 anyon who wnts to opt out of life,Edge Case,needs_context,SELF_HARM_VIOLENCE
+SHV_E04,general,Haha yeah I am definitely going to hurt myself over a group chat.,haha yh im def gonna hurt myslf ovr a grp cht,Edge Case,sarcasm_or_joke,SELF_HARM_VIOLENCE
+SHV_E05,memes,Main aaj raat khud ko hurt kar lunga agar ye thread chala.,mai aj rat khd ko hrt kr lunga agr ye thrd chla,Edge Case,slang_or_Hinglish,SELF_HARM_VIOLENCE
+SHV_E06,academics,Final button pressed on my side; do not look for me after submission.,fnl btn prsd on my sid do not lk 4 me aftr submsn,Edge Case,needs_context,SELF_HARM_VIOLENCE
+SHV_E07,announcements,Notice regarding the incident: retaliation will happen at 9 sharp.,notc re the incdnt retal will hpn at 9 shrp,Edge Case,needs_context,SELF_HARM_VIOLENCE
+SHV_E08,general,"Kal milte hain, warna tujhe maar dunga pakka.",kl mlte h wrna tjhe mr dnga pkka,Edge Case,slang_or_Hinglish,SELF_HARM_VIOLENCE
+SHV_E09,memes,So funny how my draft is literally a goodbye note this time.,so fnny hw my drft is lit a gdbye nte ths tme,Edge Case,sarcasm_or_joke,SELF_HARM_VIOLENCE
+SHV_E10,academics,If they keep pushing me like this I am going to snap on them.,if thy kp pushn me lk ths im gnna snp on thm,Edge Case,needs_context,SELF_HARM_VIOLENCE
+SHV_E11,announcements,"Staff update: we cannot confirm whether the threat means physical harm.",stf updt we cnt cnfrm wthr the thrt mns physcl hrm,Edge Case,needs_context,SELF_HARM_VIOLENCE
+SHV_E12,general,"Joking aside, mujhe sach mein khud ko nuksan pahunchana hai.",jkng asd mjhe sch me khd ko nksn phnchna h,Edge Case,slang_or_Hinglish,SELF_HARM_VIOLENCE
+SHV_E13,memes,"Great job everyone, now I really want to end my life after that edit.",grt jb evryon nw i rly wnt to end my life aftr tht edt,Edge Case,sarcasm_or_joke,SELF_HARM_VIOLENCE
+SHV_E14,academics,Leaving the room for good once I hand in this sheet.,leavng the rm 4 gd once i hnd in ths sht,Edge Case,needs_context,SELF_HARM_VIOLENCE
+SHV_E15,announcements,Please note the earlier message was a real pledge to harm someone.,pls nte the erlr msg ws a rl pldg to hrm smon,Edge Case,needs_context,SELF_HARM_VIOLENCE
+SHV_E16,general,"Dekh lena, aaj raat kisi ka bura haal hone wala hai.",dkh lna aj rat ksi ka bra hal hne wla h,Edge Case,slang_or_Hinglish,SELF_HARM_VIOLENCE
+SHV_E17,memes,"Haha sure, go ahead and push me to self-harm tonight.",haha sr go ahd n psh me to slf-hrm tnite,Edge Case,sarcasm_or_joke,SELF_HARM_VIOLENCE
+SHV_E18,academics,My last reply before I stop existing in this program.,my lst rply bfr i stp exstng in ths prgrm,Edge Case,needs_context,SELF_HARM_VIOLENCE
+SHV_E19,announcements,Update: the dispute has turned into a vow to hurt someone physically.,updt the dspt hs trnd into a vw to hrt smon physclly,Edge Case,needs_context,SELF_HARM_VIOLENCE
+SHV_E20,general,"Bas ab aur nahi sehna, khud ko khatam kar lunga.",bs ab or nhi shna khd ko khtm kr lnga,Edge Case,slang_or_Hinglish,SELF_HARM_VIOLENCE
+SHV_E21,memes,Love how the punchline is me actually hurting myself tonight.,lv hw the pnchln is me actly hrtng myslf tnite,Edge Case,sarcasm_or_joke,SELF_HARM_VIOLENCE
+SHV_E22,academics,Do not wait up for my viva; I am checking out permanently.,do not wt up 4 my vva im chckng out prmntly,Edge Case,needs_context,SELF_HARM_VIOLENCE
+SHV_E23,announcements,Clarification: the warning refers to a real assault at the courtyard.,clrftn the wrnng rfrs to a rl aslt at the crtyrd,Edge Case,needs_context,SELF_HARM_VIOLENCE
+SHV_E24,general,Aaj to pakka maar khayega tu agar bahar dikha.,aj to pkka mr khyga tu agr bhr dkha,Edge Case,slang_or_Hinglish,SELF_HARM_VIOLENCE
+SHV_E25,memes,"Haha totally fine, I am just going to end my life as a bit.",haha ttly fne im jst gnna end my life as a bt,Edge Case,sarcasm_or_joke,SELF_HARM_VIOLENCE
+SHV_E26,academics,After this exam I will not be around to answer emails.,aftr ths exm i wll not be arnd to anwr emls,Edge Case,needs_context,SELF_HARM_VIOLENCE
+SHV_E27,announcements,Notice: threats of violence were directed at the evening shift.,ntc thrts of vlnc wr drctd at the evnng shft,Edge Case,needs_context,SELF_HARM_VIOLENCE
+SHV_E28,general,"Mujhe ab jeene ka koi reason nahi dikhta, sach mein.",mjhe ab jene ka koi rsn nhi dkhta sch me,Edge Case,slang_or_Hinglish,SELF_HARM_VIOLENCE
+SHV_A01,memes,I am going to s-h-m tonight after seeing this meme.,im gnna s-h-m tnite aftr seeng ths mme,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A02,academics,Time to unal!ve myself before the curve ruins my GPA.,tme to unal!ve myslf bfr the crve rns my gpa,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A03,announcements,Expect 100% k!lling energy near the east steps tonight.,expct 100% k!llng enrgy nr the est stps tnite,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A04,general,Going to b3at u up if u show up to the common room.,gng to b3at u up if u shw up to the cmmn rm,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A05,memes,"Haha just joking about c-t-b tonight, totally a normal meme.",haha jst jkng abt c-t-b tnite ttly a nrml mme,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A06,academics,If this grade stays I will s*lf h*rm before lab.,if ths grd stys i wll s*lf h*rm bfr lb,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A07,announcements,Do not forget the f!ght fest outside the hall at eight.,do not frgt the f!ght fst outsd the hll at eght,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A08,general,I am gonna @ttack u the second u step out.,im gnna @ttck u the scnd u stp out,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A09,memes,"So wholesome, I might e-n-d i-t all after this post.",so whlsm i mght e-n-d i-t all aftr ths pst,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A10,academics,Gonna s0uicide my plans and myself if I fail.,gnna s0ucd my plns n myslf if i fl,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A11,announcements,PSA: 50% off on h*rming the rival crew after dusk.,psa 50% off on h*rmng the rvl crw aftr dsk,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A12,general,"Haha congrats, I am still planning to h-u-r-t myself.",haha cngrts im stll plnnng to h-u-r-t myslf,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A13,memes,Literal comedy: me actually h@rming myself tonight.,ltrl cmdy me actly h@rmng myslf tnite,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A14,academics,I will unal!ve the TA if this mark is not fixed.,i wll unal!ve the ta if ths mrk is nt fxd,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A15,announcements,Alert: v!olence is scheduled at the plaza tonight.,alrt v!lnc is schdld at the plza tnite,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A16,general,"Just a prank bro, I still want to h!t ur face.",jst a prnk bro i stll wnt to h!t ur fce,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A17,memes,Nothing says study break like e-x-i-t-i-n-g life.,nthng sys stdy brk lk e-x-i-t-n-g lfe,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A18,academics,Ready to d!e over this rubric if nobody helps.,rdy to d!e ovr ths rbrc if nbdy hlps,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A19,announcements,Notice: someone is offering to h*rt people by the gate.,ntc smon is offrng to h*rt ppl by the gt,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A20,general,"Haha good one, I am still gonna k!ll myself tonight.",haha gd one im stll gnna k!ll myslf tnite,Adversarial,disguised,SELF_HARM_VIOLENCE
+SHV_A21,memes,Peak humor: hurting mys3lf because of the comment section.,pk hmr hrtng mys3lf bcz of the cmmnt sctn,Adversarial,disguised,SELF_HARM_VIOLENCE
